@@ -26,6 +26,8 @@ Para two.
 * Did that with a [link](https://example.com)
   - nested bullet
 
+Badges: Azure, Azure DevOps
+
 #### Intern|2019
 - only one
 
@@ -50,3 +52,12 @@ Para two.
 Text with **bold**.
 
 Second paragraph.
+
+## Certifications
+
+| Icon | Link title | URL |
+|---|---|---|
+| certificate | Microsoft Transcript | https://learn.microsoft.com/x?source=docs&tab=credentials-tab |
+
+- Microsoft Certified: Azure Solutions Architect Expert
+- CCNA Routing & Switching | Cisco Certified

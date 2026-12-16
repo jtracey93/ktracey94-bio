@@ -85,6 +85,12 @@ Delivered sustained improvements in departmental outcomes.
 - Recruited a team of three.
 ```
 
+*Optional.* To show small skill badges under a job, add a line that starts with `Badges:` after the bullets. Leave an empty line before it. Separate the badges with commas.
+
+```markdown
+Badges: Timetabling, Data analysis, Coaching
+```
+
 **Education** is a table. Add a row by copying a row. Leave **Details** empty if you have nothing to add.
 
 ```markdown
@@ -105,6 +111,14 @@ Delivered sustained improvements in departmental outcomes.
 
 **Certifications**, **Interests** and **References** are bullet lists. References should say how to ask for a reference. Do not publish referee names or contact details.
 
+*Optional.* To add links to online transcripts or certificates, put a table above the Certifications bullets. Each row has an icon, the link text and the web address.
+
+```markdown
+| Icon | Link title | URL |
+|------|------------|-----|
+| certificate | Online transcript | https://example.com/transcript |
+```
+
 ### Tables
 
 - Keep the `|` at the start and end of every line. You can leave a cell empty.
@@ -117,12 +131,13 @@ Open the [`static/img` folder](https://github.com/jtracey93/ktracey94-bio/tree/m
 
 ## Icons
 
-The site uses **Font Awesome 5.15.3 Free** (loaded via CDN). Icons appear in two places:
+The site uses **Font Awesome 5.15.3 Free** (loaded via CDN). Icons appear in three places:
 
 | Location | Where you set it |
 |----------|------------------|
 | Contact links (right-hand sidebar) | First column of the **Contact** table |
 | Highlights section | After the `\|` in each Highlights heading |
+| Transcript links (optional) | First column of the **Certifications** table |
 
 You can write an icon in either form:
 
@@ -165,11 +180,13 @@ Open [http://localhost:1313](http://localhost:1313) to preview the site. Hugo wa
 |------|-----|
 | `data.html` | Strips `<!-- comments -->`, splits on `##` headings, builds the data for each section, fails the build on an unknown heading or a missing `# Name` |
 | `blocks.html` | Splits text on `###` or `####` headings. `Title \| extra` gives the title and the extra detail (place, dates or icon) |
-| `table.html` | Reads a markdown table by column position. Each cell supports inline markdown. `\|` is a literal pipe |
+| `table.html` | Reads a markdown table by column position. Each cell supports inline markdown. `\|` is a literal pipe. Returns the rendered cells and the raw text (used for URLs) |
 | `bullets.html` | Reads `- ` and `* ` bullet lines. Nested bullets are flattened |
 | `icon.html` | Turns `lightbulb` into `fas fa-lightbulb`. Values with a space are used as written |
 
-Not supported (the old YAML supported them but nothing used them): `Class`, `Badges`, `DiplomaLinks`, and reference `Relation` and `Contacts`. Text under the `## Highlights`, `## Experience` or `## Skills` heading but before its first `###` heading is ignored.
+Optional, and not used on this site yet: a `Badges:` line under a job (`Badges` in the theme) and a transcript table under Certifications (`DiplomaLinks`). The same parser runs on [jtracey93/bio](https://github.com/jtracey93/bio).
+
+Not supported (the old YAML supported them but nothing used them): `Class`, and reference `Relation` and `Contacts`. Text under the `## Highlights`, `## Experience` or `## Skills` heading but before its first `###` heading is ignored.
 
 The browser tab title comes from `title` in `config.toml`. Link previews use the first 200 characters of the Profile.
 

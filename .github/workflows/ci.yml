@@ -29,8 +29,12 @@ jobs:
           <h3 class=education__title>Short row</h3>
           <h3 class=experience__date>2019</h3>
           <li class=experience__bullet>nested bullet</li>
+          <li class=experience__badge>Azure DevOps</li>
           <i class="fas fa-envelope">
           <i class="fab fa-github">
           <div class=highlights__description><p>Text with <strong>bold</strong>.</p>
           <span>Group A</span>
+          <li>CCNA Routing & Switching | Cisco Certified</li>
+          source=docs&amp;tab=credentials-tab
+          <i class="fas fa-certificate">
           EOF

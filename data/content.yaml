@@ -1,7 +1,7 @@
 BasicInfo:
   FirstName: Kate
   LastName: Tracey
-  SubTitle: Values-Driven, Person-Centred Advocate for Sustainable, Positive Change
+  SubTitle: Values-Driven, Person-Centred Leader | Innovative Resource Developer | Advocate for Sustainable, Positive Change
   Photo: /img/avatar.jpg
   Contacts:
     - Icon: fas fa-envelope
@@ -11,26 +11,36 @@ BasicInfo:
     - Icon: fas fa-map-marker-alt
       Info: Burgess Hill, UK
 
-# Current Secondary School Head of Geography, seeking a new challenge in a new sector.
-# Experienced in team leadership, resource creation and data analysis. 
-# Passionate about sustainability and equal rights and opportunities.
+# ???
+# ???
+
 Profile: |
   I am a compassionate, values-driven leader with experience building and developing teams, leading organisational improvements and championing the people affected by change. My career in education has given me substantial responsibility for strategy, performance, staff development, stakeholder relationships and operational delivery in a demanding environment.
-  As Head of Geography, I independently initiated a redesign of departmental curriculum and assessment practices, working collaboratively with colleagues to establish a shared vision and clear standards. During my leadership, departmental pass rates increased from 77% in 2023 to 84.4% in the latest reported year, while previously identified attainment gaps narrowed.
+  As Head of Geography, I regularly independently initiate redesigns and implementations of departmental curriculum and assessment practices, working collaboratively with colleagues to establish a shared vision and clear standards. During my leadership, departmental pass rates have increased from 77% in 2023 to 84.4% in 2026, while previously identified attainment gaps, particualrly within educationally disadvantaged groups, narrowed.
   I directly manage three colleagues, with responsibility for performance management and professional development, and have recruited a team that has remained together since 2023. Alongside this, I voluntarily represent 74 colleagues as a trade union workplace representative, helping to strengthen employee voice, wellbeing and fair working practices.
   My approach combines empathy and active listening with accountability, sound judgement and the confidence to challenge established ways of working. I am seeking opportunities to apply these strengths in a different sector, ideally within an organisation whose work makes a positive difference.
 
-# Pick a project you can describe from the first conversation to the outcome.
-# Did cost, travel or accessibility stop anyone taking part in fieldwork?
-# How did you find out? Who helped you change the plan? What changed for pupils?
-# Example: Feedback from [group] revealed [barrier]. I worked with [partner] to [change].
 Highlights:
-  - Icon: fas fa-map-marked-alt
-    Title: "[Project or programme name]"
-    Description: "[Who needed support? What did you organise, and what changed for them?]"
-  - Icon: fas fa-handshake
-    Title: "[Partnership or joint initiative]"
-    Description: "[Who did you bring together? What did each partner contribute?]"
+  - Icon: fas fa-chart-line
+    Title: "Measurable Performance Improvement"
+    Description: "Delivered sustained improvements in departmental outcomes, with pass rates increasing from 77% in 2023 to 84.4% in the latest reported year. Used performance data to identify areas for improvement, implement targeted strategies and evaluate their effectiveness, embedding a culture of continuous improvement and accountability."
+
+  - Icon: fas fa-lightbulb
+    Title: "Strategic Curriculum Transformation"
+    Description: "Independently initiated and led a comprehensive curriculum redesign, transforming how learning is structured, delivered and assessed. Developed an innovative approach centred on meaningful, real-world questions, prioritising engagement, accessibility and purposeful learning. Established a clear strategic vision, empowered colleagues to develop resources collaboratively and maintained consistency through quality assurance."
+
+  - Icon: fas fa-book-open
+    Title: "Inclusive Learning & Resource Development"
+    Description: "Championed accessible, inclusive learning through the development of engaging educational resources and consistent approaches to vocabulary, assessment and knowledge acquisition. Successfully eliminated a five-percentage-point gender attainment gap, while increasing the proportion of students with English as an additional language achieving grades 9–7 from 27.27% to 39.1%."
+
+  - Icon: fas fa-users
+    Title: "People Leadership, Recruitment & Professional Development"
+    Description: "Successfully recruited and developed a team of three professionals, with direct responsibility for performance management, coaching and professional development. Mentored an early-career teacher through their first two years in the profession, providing structured guidance, support and opportunities for professional growth. Fostered a collaborative working environment built on trust, shared accountability and individual ownership."
+
+  - Icon: fas fa-bullhorn
+    Title: "Employee Advocacy & Organisational Change"
+    Description: "Voluntarily represent 74 colleagues as a workplace trade union representative, championing employee wellbeing, fair treatment and positive organisational change. Established structured opportunities for employee consultation through surveys and regular
+
 
 Experience:
   - Employer: Blatchington Mill School

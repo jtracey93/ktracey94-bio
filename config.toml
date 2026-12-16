@@ -1,0 +1,30 @@
+baseURL = "https://kate.thetraceys.co.uk/"
+languageCode = "en"
+title = "Kate Tracey | Head of Geography"
+theme = "almeida-cv"
+disableKinds = ["page", "section", "taxonomy", "term", "RSS", "sitemap"]
+
+[params]
+  colorPrimary = "#004225"
+  colorSecondary = "#486952"
+  colorPageBackground = "#e3ebe1"
+  colorRightColumnBackground = "#004225"
+  colorRightColumnHeadingText = "#fffdf4"
+  colorRightColumnBodyText = "#fffdf4"
+  colorRightColumnIconPrimary = "#004225"
+  colorRightColumnIconBackground = "#c5dfbd"
+  colorIconPrimary = "#fffdf4"
+  colorIconBackground = "#004225"
+  colorLight = "#fffdf4"
+  colorDark = "#203d30"
+  pages = 1
+  swapColumns = false
+  footerNote = " "
+  enableMetaTags = true
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      # Allow raw HTML (e.g. <br>, <a>) in profile YAML processed by markdownify.
+      # Content is fully owner-authored; no user-generated input is rendered.
+      unsafe = true

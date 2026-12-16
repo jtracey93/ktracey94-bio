@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" fill="none" stroke="#c5dfbd" stroke-opacity=".25">
+  <defs>
+    <path id="ridge" d="M-30 170C48 165 19 87 101 77S182 122 228 75 238 5 350 1"/>
+  </defs>
+  <use href="#ridge"/>
+  <use href="#ridge" y="14"/>
+  <use href="#ridge" y="28"/>
+  <use href="#ridge" y="42"/>
+  <use href="#ridge" y="56"/>
+  <use href="#ridge" y="70"/>
+  <use href="#ridge" y="84"/>
+  <use href="#ridge" y="98"/>
+  <use href="#ridge" y="112"/>
+  <use href="#ridge" y="126"/>
+  <use href="#ridge" y="140"/>
+  <use href="#ridge" y="154"/>
+  <use href="#ridge" y="168"/>
+  <use href="#ridge" y="182"/>
+  <use href="#ridge" y="196"/>
+  <use href="#ridge" y="210"/>
+  <use href="#ridge" y="224"/>
+</svg>

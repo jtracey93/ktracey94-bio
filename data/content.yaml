@@ -1,0 +1,82 @@
+BasicInfo:
+  FirstName: Kate
+  LastName: Tracey
+  SubTitle: Head of Geography
+  Photo: /img/avatar.jpg
+  Contacts:
+    - Icon: fas fa-envelope
+      Info: <a href="mailto:kate@thetraceys.co.uk">kate@thetraceys.co.uk</a>
+    - Icon: fab fa-linkedin-in
+      Info: <a href="https://www.linkedin.com/in/kate-t-34830019b/">LinkedIn</a>
+    - Icon: fas fa-map-marker-alt
+      Info: Burgess Hill, UK
+
+# Add one sentence about a problem you helped solve and who benefited.
+# Write for someone outside education. Explain school terms and omit pupil names.
+Profile: |
+  I lead the geography department at Blatchington Mill School in Hove. I joined the school as a teacher in 2016 and have combined teaching with department leadership since 2021.
+
+# Pick a project you can describe from the first conversation to the outcome.
+# Did cost, travel or accessibility stop anyone taking part in fieldwork?
+# How did you find out? Who helped you change the plan? What changed for pupils?
+# Example: Feedback from [group] revealed [barrier]. I worked with [partner] to [change].
+Highlights:
+  - Icon: fas fa-map-marked-alt
+    Title: "[Project or programme name]"
+    Description: "[Who needed support? What did you organise, and what changed for them?]"
+  - Icon: fas fa-handshake
+    Title: "[Partnership or joint initiative]"
+    Description: "[Who did you bring together? What did each partner contribute?]"
+
+Experience:
+  - Employer: Blatchington Mill School
+    Place: Hove, UK
+    Positions:
+      - Title: Head of Geography
+        Date: April 2021 to present
+        # Think of a change you led, such as redesigning a course or arranging a visit.
+        # What options did you consider? How did you agree a plan and share the work?
+        # What evidence persuaded you to continue, adapt or stop?
+        # Example: We compared [measure] before and after [change]. I recommended [next step] because [finding].
+        Details:
+          - "[Describe how you took an idea from proposal to delivery.]"
+          - "[What did you measure, and how did the results change your plans?]"
+      - Title: Teacher of Geography
+        Date: September 2016 to present
+        # Did pupil feedback challenge an assumption? How did you check it against work samples?
+        # Describe how you explained the findings to a family, colleague or partner.
+        # Example: I noticed [pattern] in [source]. I tried [approach] and checked [evidence] to see whether it helped.
+        Details:
+          - "[Give an example of adapting a lesson or visit after listening to pupils.]"
+
+Education:
+  - Course: PGCE in Secondary Geography
+    Place: University of Brighton
+    Date: September 2015 to July 2016
+  - Course: Bachelor's degree in Geography (2:1)
+    Place: University of Brighton
+    Date: September 2012 to July 2015
+    # If relevant, describe research, interviews or data analysis from your degree.
+    Details: "[What did you research, and what did the evidence tell you?]"
+
+Diplomas:
+  - "[Course or certificate, provider and year]"
+
+Skills:
+  - Family: Decision-making
+    Items:
+      - "[How did you weigh up different views?]"
+  - Family: "[Another skill]"
+    Items:
+      - "[Where did you use it?]"
+
+Languages:
+  - Name: "[Language]"
+    Level: "[Level]"
+
+Interests:
+  - "[An activity or cause you care about]"
+
+# Keep referee names and contact details private.
+References:
+  - Name: "[How to request a reference]"

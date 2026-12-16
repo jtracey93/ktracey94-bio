@@ -42,7 +42,11 @@
 {{- range partial "cv/blocks.html" (dict "text" ($s.Get "experience") "level" 3) -}}
   {{- $jobs := slice -}}
   {{- range partial "cv/blocks.html" (dict "text" .body "level" 4) -}}
-    {{- $jobs = $jobs | append (dict "Title" .head "Date" .extra "Details" (partial "cv/bullets.html" .body)) -}}
+    {{- $badges := slice -}}
+    {{- with findRESubmatch `(?m)^Badges:[ \t]*(.+?)[ \t]*$` .body 1 -}}
+      {{- range split (index . 0 1) "," -}}{{- $badges = $badges | append (trim . " ") -}}{{- end -}}
+    {{- end -}}
+    {{- $jobs = $jobs | append (dict "Title" .head "Date" .extra "Details" (partial "cv/bullets.html" .body) "Badges" $badges) -}}
   {{- end -}}
   {{- $experience = $experience | append (dict "Employer" .head "Place" .extra "Positions" $jobs) -}}
 {{- end -}}
@@ -62,6 +66,11 @@
   {{- $languages = $languages | append (dict "Name" (index .cells 0) "Level" (index .cells 1)) -}}
 {{- end -}}
 
+{{- $diplomaLinks := slice -}}
+{{- range partial "cv/table.html" (dict "text" ($s.Get "certifications") "cols" 3) -}}
+  {{- $diplomaLinks = $diplomaLinks | append (dict "Icon" (partial "cv/icon.html" (index .raw 0)) "Title" (index .raw 1) "URL" (index .raw 2)) -}}
+{{- end -}}
+
 {{- $references := slice -}}
 {{- range partial "cv/bullets.html" ($s.Get "references") -}}
   {{- $references = $references | append (dict "Name" .) -}}
@@ -79,6 +88,7 @@
   "Experience" $experience
   "Education" $education
   "Diplomas" (partial "cv/bullets.html" ($s.Get "certifications"))
+  "DiplomaLinks" $diplomaLinks
   "Skills" $skills
   "Languages" $languages
   "Interests" (partial "cv/bullets.html" ($s.Get "interests"))

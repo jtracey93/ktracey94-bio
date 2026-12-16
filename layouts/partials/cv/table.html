@@ -1,4 +1,4 @@
-{{- /* Reads a markdown table. Skips the header and divider rows. Returns one list of exactly .cols cells per row, with inline markdown rendered. Write \| for a literal pipe. */ -}}
+{{- /* Reads a markdown table. Skips the header and divider rows. Returns one dict per row: "cells" holds exactly .cols cells with inline markdown rendered, "raw" holds the same cells as typed (for URLs). Write \| for a literal pipe. */ -}}
 {{- $cols := .cols -}}
 {{- $rows := slice -}}
 {{- $seenHeader := false -}}
@@ -8,12 +8,14 @@
     {{- if $seenHeader -}}
       {{- $cells := split (replaceRE `^\||\|$` "" $l) "|" -}}
       {{- $row := slice -}}
+      {{- $raw := slice -}}
       {{- range seq $cols -}}
         {{- $c := "" -}}
-        {{- if le . (len $cells) -}}{{- $c = index $cells (sub . 1) -}}{{- end -}}
-        {{- $row = $row | append (markdownify (trim $c " ")) -}}
+        {{- if le . (len $cells) -}}{{- $c = trim (index $cells (sub . 1)) " " -}}{{- end -}}
+        {{- $row = $row | append (markdownify $c) -}}
+        {{- $raw = $raw | append $c -}}
       {{- end -}}
-      {{- $rows = $rows | append (dict "cells" $row) -}}
+      {{- $rows = $rows | append (dict "cells" $row "raw" $raw) -}}
     {{- end -}}
     {{- $seenHeader = true -}}
   {{- end -}}

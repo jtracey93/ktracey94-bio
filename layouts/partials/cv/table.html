@@ -1,0 +1,21 @@
+{{- /* Reads a markdown table. Skips the header and divider rows. Returns one list of exactly .cols cells per row, with inline markdown rendered. Write \| for a literal pipe. */ -}}
+{{- $cols := .cols -}}
+{{- $rows := slice -}}
+{{- $seenHeader := false -}}
+{{- range split .text "\n" -}}
+  {{- $l := replace (trim . " \t") `\|` "&#124;" -}}
+  {{- if and (hasPrefix $l "|") (not (findRE `^[\s|:\-]+$` $l 1)) -}}
+    {{- if $seenHeader -}}
+      {{- $cells := split (replaceRE `^\||\|$` "" $l) "|" -}}
+      {{- $row := slice -}}
+      {{- range seq $cols -}}
+        {{- $c := "" -}}
+        {{- if le . (len $cells) -}}{{- $c = index $cells (sub . 1) -}}{{- end -}}
+        {{- $row = $row | append (markdownify (trim $c " ")) -}}
+      {{- end -}}
+      {{- $rows = $rows | append (dict "cells" $row) -}}
+    {{- end -}}
+    {{- $seenHeader = true -}}
+  {{- end -}}
+{{- end -}}
+{{- return $rows -}}

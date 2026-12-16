@@ -1,7 +1,7 @@
 BasicInfo:
   FirstName: Kate
   LastName: Tracey
-  SubTitle: Head of Geography
+  SubTitle: Personal Profile
   Photo: /img/avatar.jpg
   Contacts:
     - Icon: fas fa-envelope
@@ -11,11 +11,12 @@ BasicInfo:
     - Icon: fas fa-map-marker-alt
       Info: Burgess Hill, UK
 
-# Add one sentence about a problem you helped solve and who benefited.
-# Write for someone outside education. Explain school terms and omit pupil names.
+# Current Secondary School Head of Geography, seeking a new challenge in a new sector.
+# Experienced in team leadership, resource creation and data analysis. 
+# Passionate about sustainability and equal rights and opportunities.
 Profile: |
-  I lead the geography department at Blatchington Mill School in Hove. I joined the school as a teacher in 2016 and have combined teaching with department leadership since 2021.
-  TESTING
+  I lead the geography department at Blatchington Mill School in Hove. I joined the school as a teacher in 2016 and became department head in 2021. 
+  During my time as a teacher, I have
 # Pick a project you can describe from the first conversation to the outcome.
 # Did cost, travel or accessibility stop anyone taking part in fieldwork?
 # How did you find out? Who helped you change the plan? What changed for pupils?
@@ -30,7 +31,7 @@ Highlights:
 
 Experience:
   - Employer: Blatchington Mill School
-    Place: Hove, UK
+    Place: Brighton and Hove, UK
     Positions:
       - Title: Head of Geography
         Date: April 2021 to present
@@ -53,10 +54,10 @@ Education:
   - Course: PGCE in Secondary Geography
     Place: University of Brighton
     Date: September 2015 to July 2016
-  - Course: Bachelor's degree in Geography (2:1)
+  - Course: Bachelor of Science degree in Physical Geography (2:1)
     Place: University of Brighton
     Date: September 2012 to July 2015
-    # If relevant, describe research, interviews or data analysis from your degree.
+    # Special interest and focus in GIS and spatial analysis, climate change and environmental hazards.
     Details: "[What did you research, and what did the evidence tell you?]"
 
 Diplomas:

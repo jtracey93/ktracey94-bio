@@ -157,7 +157,8 @@ Through my representative role, I have also completed two training courses, givi
 
 - Running
 - Food and Cooking
-- Music and playing piano
+- Live Music
+- Playing piano
 - Reading
 - Current Affairs and Politics
 - Formula 1 (McLaren Fan)
@@ -165,6 +166,4 @@ Through my representative role, I have also completed two training courses, givi
 
 ## References
 
-<!-- Keep referee names and contact details private. -->
-
-- [References available on request]
+- References available on request

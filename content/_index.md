@@ -88,11 +88,8 @@ Through my representative role, I have also completed two training courses, givi
 
 #### Teacher of Geography | September 2016 to present
 
-<!
-
-- [Creating and delivering lessons and educational resources
+- Creating and delivering lessons and educational resources
 - Clear communication with multiple stakeholders, including parents, colleagues, senior leadership, governors and outside agencies
-- ]
 
 ## Education
 

@@ -39,19 +39,19 @@ I am a compassionate, values-driven leader with experience building and developi
 
 As Head of Geography, I regularly independently initiate redesigns and implementations of departmental curriculum and assessment practices, working collaboratively with colleagues to establish a shared vision and clear standards. During my leadership, departmental pass rates have increased from 77% in 2023 to 84.4% in 2026, while previously identified attainment gaps, particualrly within educationally disadvantaged groups, narrowed.
 
-I directly manage three colleagues, with responsibility for performance management and professional development, and have recruited a team that has remained together since 2023. Alongside this, I voluntarily represent 74 colleagues as a trade union workplace representative, helping to strengthen employee voice, wellbeing and fair working practices.
+I directly manage three colleagues, with responsibility for performance management, quality anssurance and professional development. Alongside this, I voluntarily represent 74 colleagues as a trade union workplace representative, advocating for my colleagues, strengthen employee voice, and promoting wellbeing and fair working practices.
 
-My approach combines empathy and active listening with accountability, sound judgement and the confidence to challenge established ways of working. I am seeking opportunities to apply these strengths in a different sector, ideally within an organisation whose work makes a positive difference.
+My approach to my work combines empathy and active listening with accountability, sound judgement and the confidence to challenge established ways of working. I am seeking opportunities to apply these strengths in a different sector, ideally within an organisation whose work makes a positive difference.
 
 ## Highlights
 
 ### Measurable Performance Improvement | chart-line
 
-Delivered sustained improvements in departmental outcomes, with pass rates increasing from 77% in 2023 to 84.4% in the latest reported year. Used performance data to identify areas for improvement, implement targeted strategies and evaluate their effectiveness, embedding a culture of continuous improvement and accountability.
+Delivered sustained improvements in departmental outcomes, with student pass rates increasing from 77% in 2023 to 84.4% in 2026- 17% higher than the national average. Using performance data, I worked to identify areas for improvement, implement targeted intervention strategies and evaluate their effectiveness, embedding a culture of continuous improvement and accountability for students.
 
 ### Strategic Curriculum Transformation | lightbulb
 
-Independently initiated and led a comprehensive curriculum redesign, transforming how learning is structured, delivered and assessed. Developed an innovative approach centred on meaningful, real-world questions, prioritising engagement, accessibility and purposeful learning. Established a clear strategic vision, empowered colleagues to develop resources collaboratively and maintained consistency through quality assurance.
+Initiated and led a comprehensive curriculum redesign, transforming how learning is structured, delivered and assessed across a wide range of subjects. Developed an innovative approach centred on meaningful, real-world questions, prioritising engagement, accessibility and purposeful learning. Established a clear strategic vision, empowered colleagues to develop resources collaboratively and maintained consistency through quality assurance.
 
 ### Inclusive Learning & Resource Development | book-open
 
@@ -59,11 +59,11 @@ Championed accessible, inclusive learning through the development of engaging ed
 
 ### People Leadership, Recruitment & Professional Development | users
 
-Successfully recruited and developed a team of three professionals, with direct responsibility for performance management, coaching and professional development. Mentored an early-career teacher through their first two years in the profession, providing structured guidance, support and opportunities for professional growth. Fostered a collaborative working environment built on trust, shared accountability and individual ownership.
+Successfully recruited and developed a team of three professionals, with direct responsibility for performance management, coaching and professional development. Mentored early-careers teacher through their years in the profession, providing structured guidance, support and opportunities for professional growth. Fostered a collaborative working environment built on trust, shared accountability and individual ownership, whilst ensuring consistency across the department.
 
 ### Employee Advocacy & Organisational Change | bullhorn
 
-Voluntarily represent 74 colleagues as a workplace trade union representative, championing employee wellbeing, fair treatment and positive organisational change. Established structured opportunities for employee consultation through surveys and regular and regular meetings, successfully advocating for the introduction of an annual directed time calendar and securing an ongoing role in reviewing workload arrangements before publication..
+Voluntarily represent 74 colleagues as a workplace trade union representative, championing employee wellbeing, fair treatment and positive organisational change. Established structured opportunities for employee consultation through surveys and regular meetings, which are regularly bro to senior leadership. Successes vnclude advocating for the introduction of an annual directed time calendar, securing an ongoing role in reviewing whole-staff workload arrangements before wider publication and reduction in unnecessary whole-staff meetings; promoting efficient, valuable communication and protecting Valuable staff time.
 
 ## Experience
 

@@ -49,17 +49,21 @@ My approach to my work combines empathy and active listening with accountability
 
 Delivered sustained improvements in departmental outcomes, with student pass rates increasing from 77% in 2023 to 84.4% in 2026- 17% higher than the national average. Using performance data, I worked to identify areas for improvement, implement targeted intervention strategies and evaluate their effectiveness, embedding a culture of continuous improvement and accountability for students.
 
+### Data Driven Strategy and Decision Making | bullseye
+Analysed examination results and student performance data to identify attainment gaps, recognise patterns and develop targeted strategies for improvement. Implemented and evaluated interventions to address inequalities, successfully eliminating a five-percentage-point gender attainment gap and achieving equal pass rates of approximately 84% for boys and girls. Improved outcomes for students with English as an Additional Language (EAL), increasing the proportion achieving grades 9–7 from 27.27% to 39.1%. Demonstrated a consistent ability to translate complex data into actionable strategies and measurable improvements.
+
+
 ### Strategic Curriculum Transformation | lightbulb
 
-Initiated and led a comprehensive curriculum redesign, transforming how learning is structured, delivered and assessed across a wide range of subjects. Developed an innovative approach centred on meaningful, real-world questions, prioritising engagement, accessibility and purposeful learning. Established a clear strategic vision, empowered colleagues to develop resources collaboratively and maintained consistency through quality assurance.
+Initiated and led a comprehensive curriculum redesign, transforming how learning is structured, delivered and assessed across a wide range of topics. Developed an innovative approach centred on meaningful, real-world questions, prioritising engagement, accessibility and purposeful learning. Established a clear strategic vision, empowered colleagues to develop resources collaboratively and maintained consistency through quality assurance. 
 
 ### Inclusive Learning & Resource Development | book-open
 
-Championed accessible, inclusive learning through the development of engaging educational resources and consistent approaches to vocabulary, assessment and knowledge acquisition. Successfully eliminated a five-percentage-point gender attainment gap, while increasing the proportion of students with English as an additional language achieving grades 9–7 from 27.27% to 39.1%.
+Inclusive Learning & Resource DevelopmentChampioned accessible, inclusive learning through the development of engaging educational resources and consistent approaches to vocabulary, assessment and knowledge acquisition. Prioritised removing barriers to learning, ensuring resources are purposeful and a value-driven approach to task-setting.
 
 ### People Leadership, Recruitment & Professional Development | users
 
-Successfully recruited and developed a team of three professionals, with direct responsibility for performance management, coaching and professional development. Mentored early-careers teacher through their years in the profession, providing structured guidance, support and opportunities for professional growth. Fostered a collaborative working environment built on trust, shared accountability and individual ownership, whilst ensuring consistency across the department.
+Successfully recruited and developed a team of three professionals, with direct responsibility for performance management, coaching and professional development. Mentored early-career teachers through their first years in the profession, providing structured guidance, support and opportunities for professional growth. Fostered a collaborative working environment built on trust, shared accountability and individual ownership, whilst ensuring consistency across the department.
 
 ### Employee Advocacy & Organisational Change | bullhorn
 

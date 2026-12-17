@@ -417,6 +417,11 @@
     }
 }
 
+// Skills — only show the theme's colon when the skill has sub-points
+.skills__group span:not(:has(~ li))::after {
+    content: none;
+}
+
 // GitHub footer link — screen only
 .site-footer {
     text-align: center;

@@ -132,12 +132,19 @@ Through my representative role, I have also completed two training courses, givi
 ## Skills
 
 ### Decision-making
-
-- Frequent
-
-### [Another skill]
-
-- [Where did you use it?]
+### Strategic Leadership
+### People Management
+### Programme Development
+### Resource Design
+### Data Analysis
+## Training & Mentoring
+### Quality Assurance
+### Performance Improvement
+### Budget Management
+### Public Speaking
+### Digital Literacy and Proficiency
+### AI Assisted Content Development
+### Creative Problem-Solving
 
 ## Languages
 

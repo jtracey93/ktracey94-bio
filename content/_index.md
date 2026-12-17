@@ -82,25 +82,16 @@ Through my representative role, I have also completed two training courses, givi
 
 #### Head of Geography | April 2021 to present
 
-<!--
-  Think of a change you led, such as redesigning a course or arranging a visit.
-  What options did you consider? How did you agree a plan and share the work?
-  What evidence persuaded you to continue, adapt or stop?
-  Example: We compared [measure] before and after [change]. I recommended [next step] because [finding].
--->
-
 - [Describe how you took an idea from proposal to delivery.]
 - [What did you measure, and how did the results change your plans?]
 
 #### Teacher of Geography | September 2016 to present
 
-<!--
-  Did pupil feedback challenge an assumption? How did you check it against work samples?
-  Describe how you explained the findings to a family, colleague or partner.
-  Example: I noticed [pattern] in [source]. I tried [approach] and checked [evidence] to see whether it helped.
--->
+<!
 
-- [Give an example of adapting a lesson or visit after listening to pupils.]
+- [Creating and delivering lessons and educational resources
+- Clear communication with multiple stakeholders, including parents, colleagues, senior leadership, governors and outside agencies
+- ]
 
 ## Education
 

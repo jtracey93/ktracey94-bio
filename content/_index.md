@@ -83,13 +83,34 @@ Through my representative role, I have also completed two training courses, givi
 
 #### Head of Geography | April 2021 to present
 
-- [Describe how you took an idea from proposal to delivery.]
-- [What did you measure, and how did the results change your plans?]
+- Strategic Leadership: Independently lead the strategic direction, development and continuous improvement of the Geography department, establishing a clear vision and translating long-term objectives into practical, achievable outcomes.
+- People Management: Directly manage a team of three professionals, taking responsibility for performance management, professional development, workload allocation and maintaining high standards of delivery.
+- Curriculum Design & Development: Lead the design, implementation and evaluation of a comprehensive curriculum, ensuring learning is engaging, purposeful, accessible and connected to contemporary issues and real-world challenges.
+- Data Analysis & Evidence-Based Strategy: Analyse examination results, assessment outcomes and performance data to identify trends, attainment gaps and opportunities for improvement, developing targeted interventions and evaluating their effectiveness.
+- Change Management: Identify opportunities to improve existing practices, develop strategic solutions and lead colleagues through organisational change, balancing innovation with consistency and accountability.
+- Development & Mentoring: Coach and mentor colleagues, including early-career teachers, providing structured professional guidance, constructive feedback and opportunities to develop confidence, expertise and independence.
+- Quality Assurance: Establish and maintain consistent departmental standards through lesson observations, assessment moderation, work scrutiny and ongoing evaluation of teaching and learning resources.
+- Collaborative Leadership & Delegation: Establish a shared strategic vision while empowering colleagues to take ownership of curriculum planning and delivery, maintaining oversight through clear expectations and quality assurance.
+- Performance Improvement: Develop and implement strategies to improve departmental outcomes, monitor progress against objectives and embed a culture of continuous improvement and high expectations.
+- Recruitment & Selection: Participate in recruitment and selection processes, identifying suitable candidates and supporting the development and integration of new colleagues within the department.
+- Operational Management: Oversee the day-to-day operation of the department, coordinating staffing, resources, assessment schedules and competing priorities to ensure effective and consistent delivery.
+- Budget & Resource Management: Manage departmental budgets, prioritise expenditure and allocate resources effectively, consistently operating within financial constraints while maintaining high standards.
+- Professional Development & Training: Design and deliver professional development sessions, sharing effective practice, introducing new approaches and supporting improvements in teaching, assessment and resource development.
+- Conflict Resolution & Problem-Solving: Manage challenging situations involving colleagues, facilitating constructive conversations, establishing clear expectations and escalating concerns appropriately.
+- Employee Wellbeing & Support: Foster a compassionate and supportive working environment, responding proactively to colleagues' professional and personal challenges while balancing individual needs with organisational responsibilities.
+- Project Planning & Delivery: Plan and coordinate educational visits, fieldwork projects and enrichment opportunities, managing logistics, budgets, external partnerships and risk assessments to ensure successful delivery.
 
 #### Teacher of Geography | September 2016 to present
 
-- Creating and delivering lessons and educational resources
-- Clear communication with multiple stakeholders, including parents, colleagues, senior leadership, governors and outside agencies
+- Learning & Resource Development: Design and create engaging, accessible and inclusive educational resources, including presentations, learning activities and assessment materials, translating complex information into clear, digestible and purposeful content.
+- Communication & Presentation: Communicate complex concepts clearly and confidently to audiences with varying levels of prior knowledge, adapting explanations, language and presentation techniques to maximise understanding and engagement.
+- Inclusive Practice & Accessibility: Adapt learning materials, teaching approaches and communication strategies to accommodate diverse learning needs, ensuring equitable access to information and removing barriers to participation.
+- Assessment & Feedback: Design and deliver assessments to evaluate understanding, identify areas for development and provide constructive, actionable feedback that supports continuous improvement.
+- Data Analysis & Progress Monitoring: Analyse assessment outcomes and individual performance data to identify patterns, monitor progress and implement targeted strategies to improve learning outcomes.
+- Relationship Building & Stakeholder Engagement: Establish positive, professional relationships with students, parents, colleagues and external stakeholders, maintaining effective communication and navigating sensitive conversations with empathy and professionalism.
+- Engagement & Creative Problem-Solving: Develop innovative approaches to presenting information, connecting learning to contemporary issues and real-world challenges to encourage curiosity, critical thinking and meaningful engagement.
+- Behaviour Management & Conflict Resolution: Establish clear expectations, manage challenging situations calmly and consistently, and use effective communication and restorative approaches to support positive working relationships.
+- Safeguarding & Professional Responsibility: Maintain a safe, supportive and inclusive learning environment, exercising sound judgement, managing sensitive information appropriately and adhering to safeguarding, health and safety and data protection requirements.
 
 ## Education
 

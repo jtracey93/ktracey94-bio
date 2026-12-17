@@ -63,7 +63,7 @@ Successfully recruited and developed a team of three professionals, with direct 
 
 ### Employee Advocacy & Organisational Change | bullhorn
 
-Voluntarily represent 74 colleagues as a workplace trade union representative, championing employee wellbeing, fair treatment and positive organisational change. Established structured opportunities for employee consultation through surveys and regular meetings, which are regularly bro to senior leadership. Successes vnclude advocating for the introduction of an annual directed time calendar, securing an ongoing role in reviewing whole-staff workload arrangements before wider publication and reduction in unnecessary whole-staff meetings; promoting efficient, valuable communication and protecting Valuable staff time.
+Voluntarily represent 74 colleagues as a workplace trade union representative, championing employee wellbeing, fair treatment and positive organisational change. Established structured opportunities for employee consultation through surveys and regular meetings, which are routinely brought to senior leadership. Successes include advocating for the introduction of an annual directed time calendar, securing an ongoing role in reviewing whole-staff workload arrangements before wider publication and reduction in unnecessary whole-staff meetings; promoting efficient, purposeful communication and protecting valuable staff time.
 
 ## Experience
 

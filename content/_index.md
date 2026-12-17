@@ -126,10 +126,9 @@ Through my representative role, I have also completed two training courses, givi
 
 | Course | Institution | Dates | Details |
 |--------|-------------|-------|---------|
-| PGCE in Secondary Geography | University of Brighton | September 2015 to July 2016 | |
-| Bachelor of Science degree in Physical Geography (2:1) | University of Brighton | September 2012 to July 2015 | [Special interest and focus in GIS and spatial analysis, climate change and environmental hazards] |
+| Post Graduate Certificate of Education (PGCE) in Secondary Geography | University of Brighton | September 2015 to July 2016 | [Training in contrasting secondary schools, teaching students and observing established professionals, as well as theoretical sessions on university campus.]| 
 
-<!-- Special interest and focus in GIS and spatial analysis, climate change and environmental hazards. -->
+Bachelor of Science degree in Physical Geography (2:1) | University of Brighton | September 2012 to July 2015 | [Special interest and focus in GIS and spatial analysis, climate change and environmental hazards]
 
 ## Skills
 
@@ -145,8 +144,8 @@ Through my representative role, I have also completed two training courses, givi
 
 | Language | Level |
 |----------|-------|
-| [English] | [Native] |
-| [Spanish] | [GCSE-level and still learning] |
+| English | Native |
+| Spanish | GCSE-level and still learning |
 
 ## Interests
 

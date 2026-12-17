@@ -49,7 +49,7 @@ My approach to my work combines empathy and active listening with accountability
 
 Delivered sustained improvements in departmental outcomes, with student pass rates increasing from 77% in 2023 to 84.4% in 2026- 17% higher than the national average. Using performance data, I worked to identify areas for improvement, implement targeted intervention strategies and evaluate their effectiveness, embedding a culture of continuous improvement and accountability for students.
 
-### Data Driven Strategy and Decision Making | magnifying-glass
+### Data Driven Strategy and Decision Making | bullseye
 Analysed examination results and student performance data to identify attainment gaps, recognise patterns and develop targeted strategies for improvement. Implemented and evaluated interventions to address inequalities, successfully eliminating a five-percentage-point gender attainment gap and achieving equal pass rates of approximately 84% for boys and girls. Improved outcomes for students with English as an Additional Language (EAL), increasing the proportion achieving grades 9–7 from 27.27% to 39.1%. Demonstrated a consistent ability to translate complex data into actionable strategies and measurable improvements.
 
 

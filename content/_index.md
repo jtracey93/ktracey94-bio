@@ -112,6 +112,16 @@ Through my representative role, I have also completed two training courses, givi
 - Behaviour Management & Conflict Resolution: Establish clear expectations, manage challenging situations calmly and consistently, and use effective communication and restorative approaches to support positive working relationships.
 - Safeguarding & Professional Responsibility: Maintain a safe, supportive and inclusive learning environment, exercising sound judgement, managing sensitive information appropriately and adhering to safeguarding, health and safety and data protection requirements.
 
+#### Duke of Edinburgh’s Award Coordinator | September 2018- April 2021
+
+- Programme Development & Growth: Successfully relaunched the Duke of Edinburgh's Award programme, growing participation from zero to 145 students within three years through strategic planning, effective promotion and improvements to accessibility.
+- Strategic Programme Management: Took responsibility for the end-to-end planning, coordination and delivery of the programme, overseeing recruitment, participant engagement, operational logistics and successful completion of award requirements.
+- Equality, Diversity & Inclusion: Identified and addressed barriers to participation, introducing measures to improve financial accessibility, accommodate additional needs and simplify administrative processes, ensuring opportunities were available to a wider range of students.
+- Stakeholder Engagement & Programme Promotion: Developed and delivered presentations, assemblies and communications to promote participation, building positive relationships with students, families, external providers and community organisations.
+- Volunteer Coordination & Partnership Development: Recruited and coordinated volunteers to support programme delivery, establishing relationships with external organisations and delivering training and briefings to ensure safe, effective participation.
+- Operational & Financial Management: Managed programme budgets, payments, equipment and resources, coordinating expeditions, transport, accommodation and logistical arrangements while maintaining rigorous safeguarding and risk management procedures.
+- Monitoring, Evaluation & Impact Reporting: Monitored participant progress and completion, analysed participation among disadvantaged groups and students with additional needs, and used performance data to demonstrate programme impact to senior leadership.
+- Sustainable Programme Development and Succession Planning: Established clear systems, processes and operational frameworks to support the programme's long-term sustainability, enabling a successful transition of responsibilities and continued delivery beyond my tenure.
 ## Education
 
 | Course | Institution | Dates | Details |

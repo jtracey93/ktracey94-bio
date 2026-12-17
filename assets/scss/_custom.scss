@@ -470,6 +470,14 @@
         user-select: none;
     }
 
+    .collapsible-item {
+        cursor: pointer;
+
+        .collapsible {
+            cursor: auto;
+        }
+    }
+
     // Chevron indicator for left-column sections (title has ::after line)
     .section .collapsible-heading {
         .section__title {
@@ -479,8 +487,14 @@
 
     .collapsible-chevron {
         display: inline-block;
+        box-sizing: content-box;
         width: 1rem;
         height: 1rem;
+        padding: 0;
+        background: none;
+        color: inherit;
+        cursor: pointer;
+        border: 0;
         border-right: 2px solid currentColor;
         border-bottom: 2px solid currentColor;
         transform: rotate(-135deg);

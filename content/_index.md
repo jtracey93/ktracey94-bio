@@ -55,6 +55,7 @@ I have delivered sustained improvements in departmental outcomes, with student p
 ### Data Driven Strategy and Decision Making | bullseye
 Through detailed analysis of examination results and student performance data, I have identified attainment gaps affecting educationally disadvantaged groups and implemented targeted intervention strategies that are inclusive of all learners, while providing equitable support for those with additional needs.
 This approach has led to my team successfully eliminating a five-percentage-point gender attainment gap and achieving equal pass rates of approximately 84% for boys and girls. 
+
 This work also improved outcomes for students with English as an Additional Language, increasing the proportion achieving grades 9–7 from 27.27% to 39.1%. This demonstrates a consistent ability to translate complex data into actionable strategies and measurable improvements. Ultimately, these improved outcomes for young people can open doors for a better future.
 
 ### Strategic Curriculum Transformation | lightbulb

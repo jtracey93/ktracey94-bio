@@ -1,0 +1,86 @@
+@page {
+    size: A4;
+    margin: 14mm 15mm 16mm;
+    @bottom-right {
+        content: counter(page) " / " counter(pages);
+        font: 9pt Arial, sans-serif;
+        color: $color-secondary;
+    }
+}
+
+@media print {
+    @include reading-layout;
+    html { background: white; }
+    body {
+        font: 10.5pt/1.38 Arial, sans-serif;
+        overflow-wrap: anywhere;
+        orphans: 3;
+        widows: 3;
+    }
+    .site-footer, .sections, .print-cv, .avatar, .more { display: none; }
+    .toggle { display: block; }
+    :focus { outline: none; }
+    a { color: $color-primary; }
+
+    // Flow across the full page, including when the screen layout has a sidebar.
+    .content, .resume {
+        display: flex;
+        flex-direction: column;
+        position: static;
+        width: auto;
+        height: auto;
+        min-height: 0;
+        overflow: visible;
+        background: white;
+    }
+    .content__left, .cv-body, main, aside { display: contents; }
+    .content__right { color: inherit; }
+    .mobileHeader { order: -2; }
+    .content .contact { order: -1; }
+    #references { order: 1; }
+
+    .mobileHeader {
+        display: grid;
+        grid-template-columns: auto 1fr;
+        align-items: center;
+        column-gap: 5mm;
+        color: $color-primary;
+    }
+    .mobileHeader__avatar { width: 21mm; height: 21mm; }
+    .mainHeading { font: bold 24pt/1.15 Georgia, serif; }
+    .subHeading { font-size: 10pt; line-height: 1.35; margin-top: 1mm; }
+    .contact {
+        grid-column: 1 / -1;
+        padding-block: 3mm;
+        border-bottom: 1.5pt solid $color-primary;
+        font-size: 9.5pt;
+        color: $color-primary;
+    }
+    .contact ul { gap: 1mm 5mm; }
+
+    .section__title, .sideSection__title {
+        font: bold 15pt/1.2 Georgia, serif;
+        color: $color-primary;
+        margin: 4mm 0 2mm;
+    }
+    h3, .experience__position, .highlights__title { font-size: 11pt; font-weight: bold; }
+    .section__heading, .sideSection__heading, .experience__header, .experience__subheader,
+    h2, h3, h4 { break-after: avoid; }
+    .section__content p + p, .more + div, .more + div p + p { margin-top: 2mm; }
+    .highlights, .highlights__item { display: block; }
+    .highlights__item + .highlights__item, .education__item + .education__item { margin-top: 3mm; }
+    .highlights__icon { float: left; margin: 0 2mm 0 0; width: 5mm; font-size: 11pt; }
+    .highlights__description, .education__description { margin-top: 1mm; }
+    .experience__item { break-inside: auto; }
+    .experience__company { font-size: 12pt; }
+    .experience__subheader { margin-top: 3mm; }
+    .experience__bullet { margin-top: 1.25mm; }
+    .experience__badge { color: $color-primary; background: none; font-size: 9pt; }
+    .experience__badges { break-before: avoid; }
+    .experience__bullet:first-child, .experience__bullet:nth-last-child(2) { break-after: avoid; }
+    .highlights__item, #education, .education__item, li { break-inside: avoid; }
+    .skills, .interests { columns: 2; column-gap: 6mm; }
+    .skills .skills__group, .interests .interests__item { list-style: disc; margin-left: 1.4em; }
+    .skills__group { margin-bottom: 1mm; }
+    .language { max-width: 85mm; }
+}

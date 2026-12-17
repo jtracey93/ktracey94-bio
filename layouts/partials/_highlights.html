@@ -7,7 +7,7 @@
         <div class="highlights">
             {{ range .Highlights }}
             <div class="highlights__item">
-                {{ if .Icon }}<i class="{{ .Icon }} highlights__icon"></i>{{ end }}
+                {{ if .Icon }}<i class="{{ .Icon }} highlights__icon" aria-hidden="true"></i>{{ end }}
                 <div class="highlights__text">
                     <h3 class="highlights__title">{{ .Title }}</h3>
                     <div class="highlights__description">{{ .Description | safeHTML }}</div>

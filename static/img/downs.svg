@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 260" preserveAspectRatio="none">
+  <defs>
+    <g id="tree">
+      <path d="M-2 0l1-21h3L2 0z"/>
+      <path d="M-10-12Q-29-11-25-26q-6-10 7-15 0-11 10-10 9-12 20 1 11-1 11 11 10 4 5 13 2 15-16 13-11 5-22 1"/>
+    </g>
+    <g id="copse">
+      <use href="#tree" transform="translate(-21 1) scale(.64)"/>
+      <use href="#tree" transform="translate(22 1) scale(.5)"/>
+      <use href="#tree" transform="translate(4) scale(.8 1)"/>
+    </g>
+    <path id="bird" d="M0 0q7 0 11 6 3-8 12-9" fill="none" stroke="#486952" stroke-width="2.4" stroke-linecap="round"/>
+  </defs>
+  <path fill="#e3ebe1" d="M0 0h1600v260H0z"/>
+  <g fill="#fffdf4">
+    <circle cx="456" cy="99" r="53"/>
+    <path d="M53 74q54-3 72-15 26-12 43 1 30-35 84-2 23-6 45 6l76 10zm805-14q78-2 102-11 17-16 39-10 40-31 80 4 19-7 41 7l96 10z"/>
+  </g>
+  <use href="#bird" x="567" y="49"/>
+  <use href="#bird" transform="translate(607 34) scale(.75)"/>
+  <use href="#bird" transform="translate(620 65) scale(.55)"/>
+  <path fill="#c2d9bc" d="M0 93Q130 30 303 103T618 122Q756 72 856 102T1033 99Q1220 63 1340 103T1600 95V260H0z"/>
+  <path fill="#a0c49f" d="M0 121Q157 91 321 132T673 132Q885 79 1084 137T1433 116L1600 95V260H0z"/>
+  <path fill="#79a884" d="M0 98Q120 71 256 129C490 225 561 103 777 159S1066 131 1230 121Q1373 118 1600 66V260H0z"/>
+  <g fill="#486952">
+    <use href="#copse" transform="translate(390 161) scale(.32)"/>
+    <use href="#tree" transform="translate(421 161) scale(.24)"/>
+    <use href="#copse" transform="translate(1060 153) scale(.35)"/>
+    <use href="#copse" transform="translate(1095 146) scale(.45)"/>
+    <use href="#tree" transform="translate(1250 126) scale(.36)"/>
+  </g>
+  <path fill="#b3ce98" d="M0 159Q133 112 386 169T855 181Q960 148 1178 155T1600 112V260H0z"/>
+  <path fill="#90b47d" d="M1042 154q94 28 136 106h242q-55-66-269-105zm-564 35q104-12 215-3l-68 74H331z"/>
+  <path fill="#52825f" d="M0 125Q107 94 253 170C390 241 561 164 723 219L896 260H0zm824 121q179-78 397-70c164 1 239-62 379-74v158H824z"/>
+  <path fill="#dce4b4" d="M1130 175c92 6 145 0 136 16-9 17-189 25-128 69h45c-98-39 88-47 95-69 5-17-76-14-148-16z"/>
+  <g fill="#255b42">
+    <use href="#copse" transform="translate(525 196) scale(.46)"/>
+    <use href="#tree" transform="translate(558 196) scale(.55)"/>
+    <use href="#copse" transform="translate(1359 173) scale(.67)"/>
+    <path d="M0 135C172 206 328 198 491 260H0zm1600-9c-167 13-244 90-422 134h422z"/>
+  </g>
+  <g fill="#004225">
+    <use href="#tree" transform="translate(73 191) scale(.95 1.25)"/>
+    <use href="#copse" transform="translate(158 202) scale(1.25 1.45)"/>
+    <use href="#tree" transform="translate(216 215) scale(.72 .86)"/>
+    <use href="#tree" transform="translate(951 245) scale(.85)"/>
+    <use href="#copse" transform="translate(996 255) scale(.56)"/>
+    <use href="#tree" transform="translate(1448 178) scale(1.1 1.25)"/>
+    <use href="#copse" transform="translate(1555 172) scale(1.2 1.5)"/>
+    <path d="M0 164q279 82 472 52t370 25q156 14 272 19H0zm1600-27q-90 12-196 84l-132 39h328z"/>
+  </g>
+</svg>

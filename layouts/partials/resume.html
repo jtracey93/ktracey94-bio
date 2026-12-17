@@ -1,0 +1,122 @@
+{{- $data := .data -}}
+{{- $original := eq .layout "original" -}}
+{{- $main := slice "profile" "highlights" "experience" "education" -}}
+{{- $side := slice "diplomas" "skills" "languages" "interests" -}}
+<!DOCTYPE html>
+<html lang="en" class="{{ if not $original }}alternative {{ end }}{{ .layout }}">
+    {{ .head }}
+<body>
+    <div class="{{ if $original }}content{{ else }}resume{{ end }}" id="top">
+        {{ if $original }}
+        <div class="content__left{{ if site.Params.swapColumns }} content__swapped__left{{ end }}">
+        {{ end }}
+            <header class="mobileHeader">
+                {{ with $data.BasicInfo.Photo }}<img class="mobileHeader__avatar" src="{{ . }}" alt="" width="400" height="400">{{ end }}
+                <div class="mobileHeader__text">
+                    <h1 class="mainHeading">{{ $data.BasicInfo.FirstName }} <span>{{ $data.BasicInfo.LastName }}</span></h1>
+                    {{ with $data.BasicInfo.SubTitle }}<p class="subHeading">{{ . }}</p>{{ end }}
+                </div>
+                {{ if not $original }}{{ partial "_contacts.html" $data }}{{ end }}
+                <button type="button" class="print-cv" hidden>
+                    <i class="fas fa-print" aria-hidden="true"></i> Print or save CV
+                </button>
+            </header>
+            {{ if not $original }}
+            <nav class="sections" aria-label="CV sections">
+                {{ range $main | append $side | append "references" }}
+                    {{ if index $data (title .) }}<a href="#{{ i18n . | anchorize }}">{{ i18n . }}</a>{{ end }}
+                {{ end }}
+            </nav>
+            <div class="cv-body">
+            {{ end }}
+            <main>
+                {{ range $main }}{{ partial (printf "_%s.html" .) $data }}{{ end }}
+                {{ if $original }}{{ partial "_references.html" $data }}{{ end }}
+            </main>
+        {{ if $original }}
+        </div>
+        <aside class="content__right{{ if site.Params.swapColumns }} content__swapped__right{{ end }}">
+            {{ partial "_avatar.html" $data }}
+            {{ partial "_contacts.html" $data }}
+        {{ else }}
+        <aside>
+        {{ end }}
+            {{ range $side }}
+                {{ if index $data (title .) }}
+                    <div id="{{ i18n . | anchorize }}">{{ partial (printf "_%s.html" .) $data }}</div>
+                {{ end }}
+            {{ end }}
+        </aside>
+        {{ if not $original }}
+            {{ partial "_references.html" $data }}
+        </div>
+        {{ end }}
+    </div>
+    <footer class="site-footer">
+        {{ if not $original }}<a href="#top"><i class="fas fa-arrow-up" aria-hidden="true"></i> Back to top</a>{{ end }}
+        <nav aria-label="CV layouts">
+            {{ range $i, $layout := .layouts }}
+                <a href="{{ if $i }}/{{ $i }}/{{ else }}/{{ end }}"{{ if eq $layout $.layout }} aria-current="page"{{ end }}>{{ if $i }}Layout {{ $i }}{{ else }}Original{{ end }}</a>
+            {{ end }}
+        </nav>
+        <a href="https://github.com/jtracey93/ktracey94-bio" target="_blank" rel="noopener noreferrer" title="View source on GitHub">
+            <i class="fab fa-github" aria-hidden="true"></i> Source
+        </a>
+    </footer>
+    <script>
+        const printButton = document.querySelector('.print-cv');
+        printButton.hidden = false;
+        printButton.addEventListener('click', () => window.print());
+
+        const original = document.documentElement.classList.contains('original');
+        const mobile = matchMedia('(max-width: 820px)');
+        let id = 0;
+
+        function disclosure(heading, content, expanded = false) {
+            if (!content?.textContent.trim() || heading.querySelector('a')) return;
+            const button = document.createElement('button');
+            button.type = 'button';
+            button.className = 'toggle';
+            content.id ||= `details-${++id}`;
+            button.setAttribute('aria-controls', content.id);
+            button.append(...heading.childNodes);
+            heading.append(button);
+
+            function show(open) {
+                button.setAttribute('aria-expanded', open);
+                content.classList.toggle('collapsed', !open);
+            }
+            show(expanded);
+            const row = heading.closest('.section__heading, .sideSection__heading, .highlights__item, .experience__subheader, .education__item') || button;
+            row.addEventListener('click', event => {
+                if (!content.contains(event.target) && !event.target.closest('a')) {
+                    show(button.getAttribute('aria-expanded') !== 'true');
+                }
+            });
+            if (heading.matches('.sideSection__title')) {
+                mobile.addEventListener('change', () => show(!mobile.matches));
+            }
+        }
+
+        document.querySelectorAll('.highlights__title').forEach(h => disclosure(h, h.nextElementSibling));
+        document.querySelectorAll('.experience__position').forEach(h => disclosure(h, h.parentElement.nextElementSibling));
+        if (original) {
+            document.querySelectorAll('.section__title, .sideSection__title').forEach(h =>
+                disclosure(h, h.parentElement.nextElementSibling, !mobile.matches || h.matches('.section__title')));
+            document.querySelectorAll('.education__title').forEach(h =>
+                disclosure(h, h.parentElement.querySelector('.education__description')));
+        } else {
+            const intro = document.querySelector('#profile .section__content > p:first-child');
+            if (intro?.nextElementSibling) {
+                const rest = document.createElement('div');
+                while (intro.nextSibling) rest.append(intro.nextSibling);
+                const more = document.createElement('div');
+                more.className = 'more';
+                more.textContent = 'Full profile';
+                intro.after(more, rest);
+                disclosure(more, rest);
+            }
+        }
+    </script>
+</body>
+</html>

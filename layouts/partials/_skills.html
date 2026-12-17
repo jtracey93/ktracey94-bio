@@ -1,0 +1,19 @@
+{{ with .Skills }}
+<div class="sideSection">
+    <div class="sideSection__heading">
+        <h2 class="sideSection__title">{{ i18n "skills" }}</h2>
+    </div>
+    <div class="sideSection__content">
+        <ul class="skills">
+            {{ range . }}
+            <li class="skills__group">
+                <span>{{ .Family | safeHTML }}</span>
+                {{ with .Items }}
+                <ul>{{ range . }}<li>{{ . | safeHTML }}</li>{{ end }}</ul>
+                {{ end }}
+            </li>
+            {{ end }}
+        </ul>
+    </div>
+</div>
+{{ end }}

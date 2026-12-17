@@ -173,6 +173,8 @@ hugo server
 
 Open [http://localhost:1313](http://localhost:1313) to preview the site. Hugo watches for file changes and reloads the browser automatically.
 
+The original layout stays at `/`. The footer links to Atlas (`/1/`), Notebook (`/2/`) and Downs (`/3/`). Hugo builds all four layouts from `content/_index.md` using `layouts/index.html` and `layouts/partials/resume.html`. Edit the CV once, not once per layout.
+
 ### How the content is read
 
 `content/_index.md` is plain markdown. The partials in `layouts/partials/cv/` turn it into the same data structure the theme used to read from `data/content.yaml`, so the theme partials are unchanged.
@@ -220,6 +222,6 @@ If the build fails, nothing is deployed and the live site stays as it was. No ma
 
 ## Export to PDF
 
-Open the site in a browser and press **Ctrl+P** (or **Cmd+P** on macOS) to print. Use "Save as PDF" for a clean, professional CV document. The theme includes a built-in print stylesheet that handles pagination and layout.
+Select **Print or save CV**, or press **Ctrl+P** (**Cmd+P** on macOS). Choose a printer or **Save as PDF** in the print dialog.
 
-The `pages` parameter in `config.toml` controls how many A4 pages the print layout spans. Adjust if content overflows.
+All four layouts use `assets/scss/_print.scss`. Printing includes the full CV, even when details are closed on screen. The text flows across as many A4 pages as it needs.

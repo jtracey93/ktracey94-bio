@@ -37,9 +37,12 @@ Values-Driven, Person-Centred Leader | Innovative Resource Developer | Advocate 
 
 I am a compassionate, values-driven leader with experience building and developing teams, leading organisational improvements and championing the people affected by change. My career in education has given me substantial responsibility for strategy, performance, staff development, stakeholder relationships and operational delivery in a demanding environment.
 
+
 As Head of Geography, I regularly independently initiate redesigns and implementations of departmental curriculum and assessment practices, working collaboratively with colleagues to establish a shared vision and clear standards. During my leadership, departmental pass rates have increased from 77% in 2023 to 84.4% in 2026, while previously identified attainment gaps, particularly within educationally disadvantaged groups, have narrowed.
 
+
 I have recruited and now directly manage three colleagues, with responsibility for their performance management and professional development as well as undertaking quality assurance. Alongside this, I voluntarily represent 74 colleagues as a trade union workplace representative, advocating for my colleagues, strengthening employee voice, and promoting wellbeing and fair working practices.
+
 
 My approach to my work combines empathy and active listening with accountability, sound judgement and the confidence to challenge established ways of working. I am seeking opportunities to apply these strengths in a different sector, ideally within an organisation whose work makes a real-world positive difference.
 
@@ -69,6 +72,9 @@ I have successfully recruited and developed a team of three professionals, with 
 ### Employee Advocacy & Organisational Change | bullhorn
 
 Alongside my main role, I voluntarily represent 74 colleagues as a workplace trade union representative, championing employee wellbeing, fair treatment and positive organisational change. I have established structured opportunities for employee consultation through surveys and regular meetings- collective issues are then routinely brought by me to senior leadership. Successes in my role as workplace representative include advocating for the introduction of an annual directed time calendar, securing an ongoing role in reviewing whole-staff workload arrangements before wider publication and a school-wide reduction in unnecessary whole-staff meetings. I consistently advocate for efficient, purposeful communication and protecting valuable staff time.
+
+Through my representative role, I have also completed two training courses, giving me tools and confidence in interpreting policy and legislation. I am proficient in identifying inconsistencies between organisational policies and day-to-day practices, advocating for greater accountability and ensuring established standards are upheld.
+
 
 ## Experience
 

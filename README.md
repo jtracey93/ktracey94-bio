@@ -33,7 +33,8 @@ If you are stuck, send the `ERROR` line to Jack.
 | *Italic* | `*italic*` |
 | A link | `[the words to click](https://the-address.com)` |
 | An email link | `[kate@example.com](mailto:kate@example.com)` |
-| A new paragraph | Leave one empty line |
+| A new line in Profile or Highlights | Press Enter once |
+| A new paragraph in Profile or Highlights | Leave one empty line |
 | A bullet | `- ` (a dash and a space), then the text, one bullet per line |
 | A hidden note | `<!-- your note -->` (it never shows on the website) |
 

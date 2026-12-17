@@ -25,6 +25,7 @@ jobs:
           done <<'EOF'
           Mary Ann <span>Smith</span>
           <strong>bold</strong>, <em>italic</em>
+          </p><p>Para two.<br>Next line.</p>
           <h3 class=education__title>A | B course</h3>
           <h3 class=education__title>Short row</h3>
           <h3 class=experience__date>2019</h3>
@@ -32,7 +33,7 @@ jobs:
           <li class=experience__badge>Azure DevOps</li>
           <i class="fas fa-envelope">
           <i class="fab fa-github">
-          <div class=highlights__description><p>Text with <strong>bold</strong>.</p>
+          <div class=highlights__description><p>Text with <strong>bold</strong>.</p><p>Second paragraph.<br>Next line.</p>
           <span>Group A</span>
           <li>CCNA Routing & Switching | Cisco Certified</li>
           source=docs&amp;tab=credentials-tab

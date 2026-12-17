@@ -18,6 +18,7 @@
 Para one with **bold**, *italic*, a [link](https://example.com) and an emoji :smile:.
 
 Para two.
+Next line.
 
 ## Experience
 ### Acme & Co | London
@@ -52,6 +53,7 @@ Badges: Azure, Azure DevOps
 Text with **bold**.
 
 Second paragraph.
+Next line.
 
 ## Certifications
 

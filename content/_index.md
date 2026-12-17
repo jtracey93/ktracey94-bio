@@ -39,7 +39,7 @@ I am a compassionate, values-driven leader with experience building and developi
 
 As Head of Geography, I regularly independently initiate redesigns and implementations of departmental curriculum and assessment practices, working collaboratively with colleagues to establish a shared vision and clear standards. During my leadership, departmental pass rates have increased from 77% in 2023 to 84.4% in 2026, while previously identified attainment gaps, particualrly within educationally disadvantaged groups, narrowed.
 
-I directly manage three colleagues, with responsibility for performance management, quality anssurance and professional development. Alongside this, I voluntarily represent 74 colleagues as a trade union workplace representative, advocating for my colleagues, strengthen employee voice, and promoting wellbeing and fair working practices.
+I directly manage three colleagues, with responsibility for performance management, quality anssurance and professional development. Alongside this, I voluntarily represent 74 colleagues as a trade union workplace representative, advocating for my colleagues, strengthening employee voice, and promoting wellbeing and fair working practices.
 
 My approach to my work combines empathy and active listening with accountability, sound judgement and the confidence to challenge established ways of working. I am seeking opportunities to apply these strengths in a different sector, ideally within an organisation whose work makes a positive difference.
 

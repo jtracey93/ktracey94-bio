@@ -79,9 +79,7 @@ I genuinely enjoy creating resources that make complex information easier to und
 I believe good resource design starts with understanding the people who will use it. I consider the barriers they might face and how information can be presented in a way that builds confidence and understanding. I'm particularly proud of the consistent approach my team has developed towards vocabulary, assessment and building knowledge, ensuring that learning is purposeful and every activity has clear value.
 
 One example I'm particularly proud of is a Year 8 fieldwork scheme I recently developed from scratch, using students' local area to bring geographical concepts to life. By connecting the skills they needed to develop with familiar places and real-world experiences, I've created opportunities for students to engage with learning in a way that feels relevant and meaningful.
-Creating resources for both students and colleagues has taught me that there's no one-
-
-size-fits-all approach. I enjoy adapting content to suit different needs, abilities and levels of experience, ensuring everyone has the opportunity and confidence to engage, understand and succeed.
+Creating resources for both students and colleagues has taught me that there's no one-size-fits-all approach. I enjoy adapting content to suit different needs, abilities and levels of experience, ensuring everyone has the opportunity and confidence to engage, understand and succeed.
 
 ### People Leadership and Development | users
 

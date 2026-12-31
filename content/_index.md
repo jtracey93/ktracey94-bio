@@ -83,7 +83,7 @@ Creating resources for both students and colleagues has taught me that there's n
 
 ### Project Ownership and Delivery | compass
 
-Prior to my current leadership role, I launched our school’s Duke of Edinburgh’s Award programmein 2018. I built this programme from the ground up, growing it from zero to 145 students in just three years.
+Prior to my current leadership role, I launched our school’s Duke of Edinburgh’s Award programme in 2018. I built this programme from the ground up, growing it from zero to 145 students in just three years.
 
 From the start, I wanted it to be open to everyone, particularly to students from disadvantaged backgrounds. I identified the barriers getting in the way and found practical solutions- improving financial support, adapting plans for students with additional needs, and simplifying the paperwork so signing up felt achievable.
 

@@ -18,7 +18,7 @@
 
 # Kate Tracey
 
-Values-Driven, Person-Centred Leader | Innovative Resource Developer | Advocate for Sustainable, Positive Change
+Values-Driven Leader | Creative Resource Developer | Champion of Meaningful Change
 
 ![Kate Tracey](/img/avatar.jpg)
 
@@ -35,16 +35,12 @@ Values-Driven, Person-Centred Leader | Innovative Resource Developer | Advocate 
 
 ## Profile
 
-I am a compassionate, values-driven leader with experience building and developing teams, leading organisational improvements and championing the people affected by change. My career in education has given me substantial responsibility for strategy, performance, staff development, stakeholder relationships and operational delivery in a demanding environment.
+I am a values-driven leader with a background in education, where I’ve built and developed teams and led changes that have delivered meaningful improvements annd measureable results. Throughout my career, I have been motivated by a genuine desire to help others succeed; supporting colleagues in developing confidence and their skill set, creating engaging and accessible resources and finding efficient, purposeful ways of working. Working in a demanding environment has strengthened my ability to balance strategic and operational responsibilities, while ensuring the people affected by change are heard, supported and represented.
 
+As Head of Geography, I've taken the lead on curriculum development, staff development and improving student outcomes, contributing to an increase in departmental pass rates from 77% in 2023 to 84.4% in 2026. I enjoy the challenge of identifying where things could be better, developing creative and practical solutions, and bringing people together to make those changes happen. I believe good leadership starts with listening, understanding different perspectives and giving people the support and confidence to do their best work. Equally, I'm not afraid to challenge existing practices when I believe there's a better or fairer way forward.
 
-As Head of Geography, I regularly independently initiate redesigns and implementations of departmental curriculum and assessment practices, working collaboratively with colleagues to establish a shared vision and clear standards. During my leadership, departmental pass rates have increased from 77% in 2023 to 84.4% in 2026, while previously identified attainment gaps, particularly within educationally disadvantaged groups, have narrowed.
+I'm now looking to bring my experience, creativity and enthusiasm into a new sector. I'm particularly drawn to organisations that have a clear purpose and genuinely care about the impact of their work. I want to continue developing professionally, contribute ideas and make a meaningful difference, while bringing the same commitment, empathy and determination that have shaped my career so far.
 
-
-I have recruited and now directly manage three colleagues, with responsibility for their performance management and professional development as well as undertaking quality assurance. Alongside this, I voluntarily represent 74 colleagues as a trade union workplace representative, advocating for my colleagues, strengthening employee voice, and promoting wellbeing and fair working practices.
-
-
-My approach to my work combines empathy and active listening with accountability, sound judgement and the confidence to challenge established ways of working. I am seeking opportunities to apply these strengths in a different sector, ideally within an organisation whose work makes a real-world positive difference.
 
 ## Highlights
 

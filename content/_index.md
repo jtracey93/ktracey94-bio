@@ -43,33 +43,61 @@ I'm now looking to bring my experience, creativity and enthusiasm into a new sec
 
 ## Highlights
 
-### Measurable Performance Improvement | chart-line
+### Improving Performance and Outcomes | chart-line
 
-I have delivered sustained improvements in departmental outcomes, with student pass rates increasing from 77% in 2023 to 84.4% in 2026- 17% higher than the national average. To achieve this, I used performance data to identify areas for improvement, established and implemented targeted intervention strategies, whilst continuously evaluating their effectiveness. This embedded a culture of continuous improvement and accountability for students, which ultimately leads to grater outcomes.
+I've led improvements in departmental performance, with student pass rates increasing from 77% in 2023 to 84.4% in 2026, placing us 17% above the national average.
+I recognised that improving outcomes required more than short-term interventions. In 2021, I began putting a longer-term strategy in place, ensuring students developed the knowledge and skills needed for GCSE success from the beginning of their secondary education. 
 
-### Data Driven Strategy and Decision Making | bullseye
-Through detailed analysis of examination results and student performance data, I have identified attainment gaps affecting educationally disadvantaged groups and implemented targeted intervention strategies that are inclusive of all learners, while providing equitable support for those with additional needs.
-This approach has led to my team successfully eliminating a five-percentage-point gender attainment gap and achieving equal pass rates of approximately 84% for boys and girls. 
+Alongside this, I used performance data to identify areas for improvement, introduce targeted support and regularly evaluate its effectiveness.
 
-This work also improved outcomes for students with English as an Additional Language, increasing the proportion achieving grades 9–7 from 27.27% to 39.1%. This demonstrates a consistent ability to translate complex data into actionable strategies and measurable improvements. Ultimately, these improved outcomes for young people can open doors for a better future.
+The students completing their GCSEs in 2026 were the first to experience this approach throughout their five years at school, making these results a particularly rewarding milestone.
 
-### Strategic Curriculum Transformation | lightbulb
 
-During my time as a Head of Department, I have initiated and led a comprehensive curriculum redesign, transforming how learning is structured, delivered and assessed across a wide range of teaching topics. I an innovative approach centred on meaningful, real-world questions- students are given an ‘enquiry’ to foster a genuine curiosity. The aim of this approach was to prioritise high engagement, accessibility and purposeful learning. I established a clear strategic vision, empowered colleagues to develop resources collaboratively and maintained consistency through quality assurance. 
+### Data Driven Decision Making | bullseye
+I enjoy using data to look beyond the obvious, understand why things aren't working as well as they could and identify opportunities to make meaningful improvements. I'm particularly interested in identifying gaps in achievement and ensuring that those facing additional barriers have a fair opportunity to succeed.
 
-### Inclusive Learning & Resource Development | book-open
+Through analysing student performance data and introducing targeted support, my team successfully eliminated a five-percentage-point difference in pass rates between boys and girls, with both groups achieving approximately 84%. We've also improved outcomes for students with English as an Additional Language, increasing the proportion achieving grades 9–7 from 27.27% to 39.1%.
 
-The resources and learning materials I create are consistently accessible, inclusive and engaging. I am particularly proud of my team's consistent approach to vocabulary development, assessment and knowledge acquisition. My work centres around removing barriers to learning, ensuring resources are purposeful and that every task has clear value. I am creative and enjoy developing resources, whether presentations, learning activities or professional development sessions, always considering the needs of my audience. I take pride in breaking down complex ideas into clear, manageable and engaging content, making information easy to understand without compromising its depth or purpose.
+To support these improvements, I led the adaptation of teaching and revision resources to make more challenging content accessible and easier to understand. I've also worked to strengthen communication with families, recognising the important role that parental engagement can play in helping students succeed.
 
-### People Leadership, Recruitment & Professional Development | users
+For me, analysing data isn't simply about improving statistics. It's about understanding the people and challenges behind the numbers, making informed decisions and creating opportunities for meaningful improvement.
 
-I have successfully recruited and developed a team of three professionals, with direct responsibility for their performance management, coaching and professional development. I have previously mentored early-career teachers through their first years in the profession, providing structured guidance, support and opportunities for professional growth. Through my leadership role, I take pride in fostering a collaborative working environment built on trust, shared accountability and individual ownership, whilst ensuring consistency across the department.
+### Curriculum Development & Innovation | lightbulb
 
-### Employee Advocacy & Organisational Change | bullhorn
+When I became Head of Geography in 2021, I recognised an opportunity to rethink how our curriculum was structured and delivered. I wanted learning to feel more purposeful, engaging and connected to the world beyond the classroom, while ensuring students developed the knowledge and skills they needed to succeed.
 
-Alongside my main role, I voluntarily represent 74 colleagues as a workplace trade union representative, championing employee wellbeing, fair treatment and positive organisational change. I have established structured opportunities for employee consultation through surveys and regular meetings- collective issues are then routinely brought by me to senior leadership. Successes in my role as workplace representative include advocating for the introduction of an annual directed time calendar, securing an ongoing role in reviewing whole-staff workload arrangements before wider publication and a school-wide reduction in unnecessary whole-staff meetings. I consistently advocate for efficient, purposeful communication and protecting valuable staff time.
+I led a significant redesign of the curriculum, introducing an enquiry-based approach built around meaningful, real-world questions. I established a clear direction for the department, worked collaboratively with colleagues to develop resources and encouraged them to take ownership of different areas of the curriculum.
 
-Through my representative role, I have also completed two training courses, giving me tools and confidence in interpreting policy and legislation. I am proficient in identifying inconsistencies between organisational policies and day-to-day practices, advocating for greater accountability and ensuring established standards are upheld.
+Throughout the process, I balanced creativity with consistency, ensuring we maintained shared expectations and regularly reviewed how effectively our approach was working. 
+
+I'm proud of the curriculum we've developed, not only because of the improvements in student engagement and outcomes, but because it's something I genuinely enjoy delivering. Its success has also influenced curriculum development beyond Geography, with other departments adopting the same approach. 
+
+### Creative and Accessible Resource Development | book-open
+
+I genuinely enjoy creating resources that make complex information easier to understand. Whether I'm developing presentations, learning activities or professional development sessions, I take pride in finding creative ways to make content clear, engaging and accessible, without losing its depth or purpose.
+
+I believe good resource design starts with understanding the people who will use it. I consider the barriers they might face and how information can be presented in a way that builds confidence and understanding. I'm particularly proud of the consistent approach my team has developed towards vocabulary, assessment and building knowledge, ensuring that learning is purposeful and every activity has clear value.
+
+One example I'm particularly proud of is a Year 8 fieldwork scheme I recently developed from scratch, using students' local area to bring geographical concepts to life. By connecting the skills they needed to develop with familiar places and real-world experiences, I've created opportunities for students to engage with learning in a way that feels relevant and meaningful.
+Creating resources for both students and colleagues has taught me that there's no one-
+
+size-fits-all approach. I enjoy adapting content to suit different needs, abilities and levels of experience, ensuring everyone has the opportunity and confidence to engage, understand and succeed.
+
+### People Leadership and Development | users
+
+I've recruited and developed a team of three colleagues, taking responsibility for their performance management, coaching and professional development. I've also mentored early-career teachers through their first years in the profession, helping them build confidence, develop their skills and find their feet in what can be a demanding environment. I'm particularly proud to have supported colleagues who have since progressed into leadership roles themselves.
+
+I genuinely enjoy supporting people to grow and recognise that everyone brings different strengths, experiences and perspectives to a team. My approach is to create an environment where colleagues feel listened to, trusted and confident contributing their ideas, while understanding what's expected of them and taking ownership of their work.
+
+I believe effective leadership is about finding the right balance between offering support and giving people the independence to develop. I'm proud of the collaborative team we've built, where colleagues can learn from one another, take responsibility and work towards shared goals.
+
+### Employee Advocacy | bullhorn
+
+Alongside my main role, I voluntarily represent 74 colleagues as a workplace trade union representative, championing employee wellbeing, fair treatment and positive organisational change. I have established structured opportunities for employee consultation through surveys and regular meetings- I then gather collective issues and present these to senior leadership.
+
+I’m really proud to have led my colleagues in securing wins for positive workplace change- these successes include advocating for the introduction of an annual directed time calendar, securing an ongoing role in reviewing whole-staff workload arrangements before they are fully implemented and a school-wide reduction in unnecessary whole-staff meetings. I consistently advocate for efficient, purposeful communication and protecting valuable staff time.
+
+Through this role, I have also completed two training courses, giving me tools and confidence in interpreting policy and workplace legislation. I am well-versed in identifying inconsistencies between organisational policies and day-to-day practices, advocating for greater accountability and ensuring that standards are being met.
 
 
 ## Experience

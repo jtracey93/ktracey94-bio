@@ -163,18 +163,20 @@ Through this role, I have also completed two training courses, giving me tools a
 
 ### Decision-making
 ### Strategic Leadership
+### Project Management
 ### People Management
 ### Programme Development
 ### Resource Design
 ### Data Analysis
 ### Training & Mentoring
 ### Quality Assurance
-### Performance Improvement
+### Stakeholder Engagement
+### Clear Communication
 ### Budget Management
 ### Public Speaking
-### Digital Literacy and Proficiency
-### AI Assisted Content Development
+### Digital Literacy and AI Assisted Content Development
 ### Creative Problem-Solving
+### Policy Interpretation and Compliance
 
 ## Languages
 

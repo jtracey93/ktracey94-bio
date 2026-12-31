@@ -116,18 +116,15 @@ Through this role, I have also completed two training courses, giving me tools a
 
 #### Head of Geography | April 2021 to present
 
-- Strategic Leadership: Independently lead the strategic direction, development and continuous improvement of the Geography department, establishing a clear vision and translating long-term objectives into practical, achievable outcomes.
-- People Management: Directly manage a team of three professionals, taking responsibility for performance management, professional development, workload allocation and maintaining high standards of delivery.
+- Strategic Leadership: Independently lead the direction, development and continuous improvement of the Geography department, establishing a clear vision and translating long-term objectives into practical, achievable outcomes.
+- People Management: Directly managing a team of three professionals, taking responsibility for performance management, professional development, workload allocation and maintaining high standards of delivery.
+- Development & Mentoring: Coaching and mentoring colleagues, including early-career teachers, providing structured professional guidance, constructive feedback and opportunities to develop confidence, expertise and independence.
 - Curriculum Design & Development: Lead the design, implementation and evaluation of a comprehensive curriculum, ensuring learning is engaging, purposeful, accessible and connected to contemporary issues and real-world challenges.
-- Data Analysis & Evidence-Based Strategy: Analyse examination results, assessment outcomes and performance data to identify trends, attainment gaps and opportunities for improvement, developing targeted interventions and evaluating their effectiveness.
-- Change Management: Identify opportunities to improve existing practices, develop strategic solutions and lead colleagues through organisational change, balancing innovation with consistency and accountability.
-- Development & Mentoring: Coach and mentor colleagues, including early-career teachers, providing structured professional guidance, constructive feedback and opportunities to develop confidence, expertise and independence.
-- Quality Assurance: Establish and maintain consistent departmental standards through lesson observations, assessment moderation, work scrutiny and ongoing evaluation of teaching and learning resources.
+- Data Analysis & Evidence-Based Strategy: Analyse exam results, assessment outcomes and performance data to identify trends, gaps and opportunities for improvement. Developing targeted interventions and evaluating their short and long-term effectiveness.
+- Quality Assurance: Establish and maintain consistently high standards through lesson observations, assessment moderation, work scrutiny and ongoing evaluation of teaching and learning resources.
 - Collaborative Leadership & Delegation: Establish a shared strategic vision while empowering colleagues to take ownership of curriculum planning and delivery, maintaining oversight through clear expectations and quality assurance.
-- Performance Improvement: Develop and implement strategies to improve departmental outcomes, monitor progress against objectives and embed a culture of continuous improvement and high expectations.
-- Recruitment & Selection: Participate in recruitment and selection processes, identifying suitable candidates and supporting the development and integration of new colleagues within the department.
 - Operational Management: Oversee the day-to-day operation of the department, coordinating staffing, resources, assessment schedules and competing priorities to ensure effective and consistent delivery.
-- Budget & Resource Management: Manage departmental budgets, prioritise expenditure and allocate resources effectively, consistently operating within financial constraints while maintaining high standards.
+- Budget & Resource Management: Manage departmental budgets, prioritise expenditure and allocate resources effectively, consistently operating within financial constraints.
 - Professional Development & Training: Design and deliver professional development sessions, sharing effective practice, introducing new approaches and supporting improvements in teaching, assessment and resource development.
 - Conflict Resolution & Problem-Solving: Manage challenging situations involving colleagues, facilitating constructive conversations, establishing clear expectations and escalating concerns appropriately.
 - Employee Wellbeing & Support: Foster a compassionate and supportive working environment, responding proactively to colleagues' professional and personal challenges while balancing individual needs with organisational responsibilities.
@@ -139,15 +136,12 @@ Through this role, I have also completed two training courses, giving me tools a
 - Communication & Presentation: Communicate complex concepts clearly and confidently to audiences with varying levels of prior knowledge, adapting explanations, language and presentation techniques to maximise understanding and engagement.
 - Inclusive Practice & Accessibility: Adapt learning materials, teaching approaches and communication strategies to accommodate diverse learning needs, ensuring equitable access to information and removing barriers to participation.
 - Assessment & Feedback: Design and deliver assessments to evaluate understanding, identify areas for development and provide constructive, actionable feedback that supports continuous improvement.
-- Data Analysis & Progress Monitoring: Analyse assessment outcomes and individual performance data to identify patterns, monitor progress and implement targeted strategies to improve learning outcomes.
 - Relationship Building & Stakeholder Engagement: Establish positive, professional relationships with students, parents, colleagues and external stakeholders, maintaining effective communication and navigating sensitive conversations with empathy and professionalism.
-- Engagement & Creative Problem-Solving: Develop innovative approaches to presenting information, connecting learning to contemporary issues and real-world challenges to encourage curiosity, critical thinking and meaningful engagement.
-- Behaviour Management & Conflict Resolution: Establish clear expectations, manage challenging situations calmly and consistently, and use effective communication and restorative approaches to support positive working relationships.
 - Safeguarding & Professional Responsibility: Maintain a safe, supportive and inclusive learning environment, exercising sound judgement, managing sensitive information appropriately and adhering to safeguarding, health and safety and data protection requirements.
 
 #### Duke of Edinburgh’s Award Coordinator | September 2018- April 2021
 
-- Programme Development & Growth: Successfully relaunched the Duke of Edinburgh's Award programme, growing participation from zero to 145 students within three years through strategic planning, effective promotion and improvements to accessibility.
+- Programme Development & Growth: Successfully launched the Duke of Edinburgh's Award programme, growing participation from zero to 145 students within three years through strategic planning, effective promotion and improvements to accessibility.
 - Strategic Programme Management: Took responsibility for the end-to-end planning, coordination and delivery of the programme, overseeing recruitment, participant engagement, operational logistics and successful completion of award requirements.
 - Equality, Diversity & Inclusion: Identified and addressed barriers to participation, introducing measures to improve financial accessibility, accommodate additional needs and simplify administrative processes, ensuring opportunities were available to a wider range of students.
 - Stakeholder Engagement & Programme Promotion: Developed and delivered presentations, assemblies and communications to promote participation, building positive relationships with students, families, external providers and community organisations.
@@ -155,6 +149,8 @@ Through this role, I have also completed two training courses, giving me tools a
 - Operational & Financial Management: Managed programme budgets, payments, equipment and resources, coordinating expeditions, transport, accommodation and logistical arrangements while maintaining rigorous safeguarding and risk management procedures.
 - Monitoring, Evaluation & Impact Reporting: Monitored participant progress and completion, analysed participation among disadvantaged groups and students with additional needs, and used performance data to demonstrate programme impact to senior leadership.
 - Sustainable Programme Development and Succession Planning: Established clear systems, processes and operational frameworks to support the programme's long-term sustainability, enabling a successful transition of responsibilities and continued delivery beyond my tenure.
+
+
 ## Education
 
 | Course | Institution | Dates | Details |

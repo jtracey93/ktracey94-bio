@@ -81,6 +81,18 @@ I believe good resource design starts with understanding the people who will use
 One example I'm particularly proud of is a Year 8 fieldwork scheme I recently developed from scratch, using students' local area to bring geographical concepts to life. By connecting the skills they needed to develop with familiar places and real-world experiences, I've created opportunities for students to engage with learning in a way that feels relevant and meaningful.
 Creating resources for both students and colleagues has taught me that there's no one-size-fits-all approach. I enjoy adapting content to suit different needs, abilities and levels of experience, ensuring everyone has the opportunity and confidence to engage, understand and succeed.
 
+### Project Ownership and Delivery | compass
+
+Prior to my current leadership role, I launched our school’s Duke of Edinburgh’s Award programmein 2018. I built this programme from the ground up, growing it from zero to 145 students in just three years.
+
+From the start, I wanted it to be open to everyone, particularly to students from disadvantaged backgrounds. I identified the barriers getting in the way and found practical solutions- improving financial support, adapting plans for students with additional needs, and simplifying the paperwork so signing up felt achievable.
+
+Getting it off the ground required, recruiting volunteers (internally as well as through outside organisations), managing budgets and equipment, running parent briefings, and coordinating expedition logistics and risk assessments. I also tracked participation closely so I could show senior leadership the real impact we were making, particularly for our disadvantaged students.
+
+What I’m proudest of isn’t just the numbers, but that it lasted. I built clear, straightforward systems so when I stepped into my Head of Geography role, the programme could be handed over smoothly. It’s still running today, even more successfully than when I left it, and I’m really proud to have built the launch pad for something that’s now an embedded part of school life.
+
+At its core, this was end-to-end project management. I built something from scratch, navigated every moving part, and left it stronger than I found it. I can take a project from zero to a lasting success.
+
 ### People Leadership and Development | users
 
 I've recruited and developed a team of three colleagues, taking responsibility for their performance management, coaching and professional development. I've also mentored early-career teachers through their first years in the profession, helping them build confidence, develop their skills and find their feet in what can be a demanding environment. I'm particularly proud to have supported colleagues who have since progressed into leadership roles themselves.

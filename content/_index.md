@@ -62,6 +62,15 @@ To support these improvements, I led the adaptation of teaching and revision res
 
 For me, analysing data isn't simply about improving statistics. It's about understanding the people and challenges behind the numbers, making informed decisions and creating opportunities for meaningful improvement.
 
+
+### People Leadership and Development | users
+
+I've recruited and developed a team of three colleagues, taking responsibility for their performance management, coaching and professional development. I've also mentored early-career teachers through their first years in the profession, helping them build confidence, develop their skills and find their feet in what can be a demanding environment. I'm particularly proud to have supported colleagues who have since progressed into leadership roles themselves.
+
+I genuinely enjoy supporting people to grow and recognise that everyone brings different strengths, experiences and perspectives to a team. My approach is to create an environment where colleagues feel listened to, trusted and confident contributing their ideas, while understanding what's expected of them and taking ownership of their work.
+
+I believe effective leadership is about finding the right balance between offering support and giving people the independence to develop. I'm proud of the collaborative team we've built, where colleagues can learn from one another, take responsibility and work towards shared goals.
+
 ### Curriculum Development & Innovation | lightbulb
 
 When I became Head of Geography in 2021, I recognised an opportunity to rethink how our curriculum was structured and delivered. I wanted learning to feel more purposeful, engaging and connected to the world beyond the classroom, while ensuring students developed the knowledge and skills they needed to succeed.
@@ -92,14 +101,6 @@ Getting it off the ground required, recruiting volunteers (internally as well as
 What I’m proudest of isn’t just the numbers, but that it lasted. I built clear, straightforward systems so when I stepped into my Head of Geography role, the programme could be handed over smoothly. It’s still running today, even more successfully than when I left it, and I’m really proud to have built the launch pad for something that’s now an embedded part of school life.
 
 At its core, this was end-to-end project management. I built something from scratch, navigated every moving part, and left it stronger than I found it. I can take a project from zero to a lasting success.
-
-### People Leadership and Development | users
-
-I've recruited and developed a team of three colleagues, taking responsibility for their performance management, coaching and professional development. I've also mentored early-career teachers through their first years in the profession, helping them build confidence, develop their skills and find their feet in what can be a demanding environment. I'm particularly proud to have supported colleagues who have since progressed into leadership roles themselves.
-
-I genuinely enjoy supporting people to grow and recognise that everyone brings different strengths, experiences and perspectives to a team. My approach is to create an environment where colleagues feel listened to, trusted and confident contributing their ideas, while understanding what's expected of them and taking ownership of their work.
-
-I believe effective leadership is about finding the right balance between offering support and giving people the independence to develop. I'm proud of the collaborative team we've built, where colleagues can learn from one another, take responsibility and work towards shared goals.
 
 ### Employee Advocacy | bullhorn
 

@@ -2,6 +2,8 @@
 
 Personal CV built with [Hugo](https://gohugo.io/) and the [almeida-cv](https://github.com/ineesalmeida/almeida-cv) theme. GitHub Pages hosts the site at [kate.thetraceys.co.uk](https://kate.thetraceys.co.uk).
 
+The **Back to top** link floats in the lower-right corner once you scroll past the header. On phones, it appears as an up arrow.
+
 ## Update the CV
 
 You do not need to write code. All the words on the website live in one file, `content/_index.md`. You edit it in your web browser.

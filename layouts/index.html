@@ -7,8 +7,8 @@
 <html lang="en" class="atlas">
     {{ partial "head.html" . }}
 <body>
-    <div class="resume" id="top">
-        <header class="mobileHeader">
+    <div class="resume">
+        <header class="mobileHeader" id="top" tabindex="-1">
             {{ with $data.BasicInfo.Photo }}<img class="mobileHeader__avatar" src="{{ . }}" alt="" width="400" height="400">{{ end }}
             <div class="mobileHeader__text">
                 <h1 class="mainHeading">{{ $data.BasicInfo.FirstName }} <span>{{ $data.BasicInfo.LastName }}</span></h1>
@@ -39,7 +39,9 @@
         </div>
     </div>
     <footer class="site-footer">
-        <a href="#top"><i class="fas fa-arrow-up" aria-hidden="true"></i> Back to top</a>
+        <a href="#top" class="back-to-top" aria-label="Back to top">
+            <i class="fas fa-arrow-up" aria-hidden="true"></i> <span>Back to top</span>
+        </a>
         <a href="https://github.com/jtracey93/ktracey94-bio" target="_blank" rel="noopener noreferrer" title="View source on GitHub">
             <i class="fab fa-github" aria-hidden="true"></i> Source
         </a>
@@ -85,6 +87,14 @@
             more.textContent = 'Full profile';
             intro.after(more, rest);
             disclosure(more, rest);
+        }
+
+        if ('IntersectionObserver' in window) {
+            const backToTop = document.querySelector('.back-to-top');
+            const observer = new IntersectionObserver(([header]) => {
+                backToTop.classList.toggle('is-floating', header.boundingClientRect.bottom <= 0);
+            });
+            observer.observe(document.getElementById('top'));
         }
     </script>
 </body>

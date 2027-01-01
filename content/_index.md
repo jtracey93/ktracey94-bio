@@ -35,7 +35,7 @@ Values-Driven Leader | Creative Resource Developer | Champion of Meaningful Chan
 
 ## Profile
 
-I am a values-driven leader, with experience in people management, programme and resource development and organisational change. I combine strategic thinking with practical problem-solving, bringing people together to deliver meaningful improvements and measurable results. I build and lead teams with compassion; understanding different perspectives and giving people the support and confidence to do their best work. <br><br>My background is in education, where I am currently Head of Geography in a large comprehensive secondary school (approximately 1600 students). Under my leadership **departmental pass rates have increased from 77% in 2023 to 84.4% in 2026**. I've led curriculum and resource development, dynamically adapted our working practices to meet emerging needs and supported colleagues' professional growth. <br><br>I’ve established and delivered projects from the ground up, including a programme which grew under my leadership **from zero to 145 participants** with continued ongoing success due to clear succession planning. Alongside this, I also voluntarily represent **74 colleagues**, working alongside senior leadership to improve organisational processes, employee wellbeing and workplace practices.<br><br>Unerpinning these successes is my confidence and ability to collaborate across different departments, communicate with senior leadership and other stakeholders, analyse and interpret data and sustainably manage budgets, whilst consistently working towards shared goals of improved outcomes for all.
+I am a values-driven leader with experience in people management, programme and resource development and organisational change. I bring people together to creatively and dynamically solve problems, achieving improved, measurable results. I build and lead teams with compassion, understanding different perspectives and giving people the support and confidence to do their best work. <br><br>My background is in education, where I am currently Head of Geography in a large comprehensive secondary school (approximately 1,600 students). Under my leadership, **departmental pass rates have increased from 77% in 2023 to 84.4% in 2026**. I've led curriculum development, dynamically adapted our working practices to meet emerging needs and supported colleagues' professional growth. <br><br>I’ve established and delivered projects from the ground up, including a programme which grew under my leadership **from zero to 145 participants** and continued successfully through clear succession planning. Alongside this, I am also a voluntary workplace representative for **74 colleagues**, working alongside senior leadership to improve organisational processes, employee wellbeing and workplace practices.<br><br>These achievements reflect my confidence and ability to collaborate across departments and build relationships with senior leadership and other stakeholders. I am also a confident data analyst, responsible budget holder and clear, approachable communicator.
 
 Throughout my career, I have been motivated by a genuine desire to help others succeed, whether that’s supporting colleagues in developing their confidence and skill set, creating engaging and accessible resources or finding efficient, purposeful ways of working. I enjoy the challenge of identifying where things could be better, developing creative and practical solutions, and bringing people together to make those changes happen. Working in a demanding environment has strengthened my ability to balance strategic and operational responsibilities, while ensuring the people affected by change are heard, supported and represented. Equally, I'm not afraid to challenge existing practices when I believe there's a better or fairer way forward, with purpose and value at the forefront of my decision-making.
 
@@ -45,7 +45,7 @@ I'm now looking to bring my leadership experience, creativity and collaborative 
 
 ### Improving Performance and Outcomes | chart-line
 
-I've led improvements in departmental performance, with student pass rates increasing from 77% in 2023 to 84.4% in 2026, placing us 17% above the national average.
+I've led improvements in departmental performance, with student pass rates at GCSE increasing from 77% in 2023 to 84.4% in 2026, placing us 17% above the national average.
 I recognised that improving outcomes required more than short-term interventions. In 2021, I began putting a longer-term strategy in place, ensuring students developed the knowledge and skills needed for GCSE success from the beginning of their secondary education. 
 
 Alongside this, I used performance data to identify areas for improvement, introduce targeted support and regularly evaluate its effectiveness.
@@ -53,7 +53,7 @@ Alongside this, I used performance data to identify areas for improvement, intro
 The students completing their GCSEs in 2026 were the first to experience this approach throughout their five years at school, making these results a particularly rewarding milestone.
 
 
-### Data Driven Decision Making | bullseye
+### Using Data to Improve Performance | bullseye
 I enjoy using data to look beyond the obvious, understand why things aren't working as well as they could and identify opportunities to make meaningful improvements. I'm particularly interested in identifying gaps in achievement and ensuring that those facing additional barriers have a fair opportunity to succeed.
 
 Through analysing student performance data and introducing targeted support, my team successfully eliminated a five-percentage-point difference in pass rates between boys and girls, with both groups achieving approximately 84%. We've also improved outcomes for students with English as an Additional Language, increasing the proportion achieving grades 9–7 from 27.27% to 39.1%.
@@ -141,7 +141,7 @@ Through this role, I have also completed two training courses, giving me tools a
 - **Relationship Building & Stakeholder Engagement**: Establish positive, professional relationships with students, parents, colleagues and external stakeholders, maintaining effective communication and navigating sensitive conversations with empathy and professionalism.
 - **Safeguarding & Professional Responsibility**: Maintain a safe, supportive and inclusive learning environment, exercising sound judgement, managing sensitive information appropriately and adhering to safeguarding, health and safety and data protection requirements.
 
-#### Duke of Edinburgh’s Award Coordinator | September 2018- April 2021
+#### Duke of Edinburgh’s Award Coordinator | September 2018 to April 2021
 
 - **Programme Development & Growth**: Successfully launched the Duke of Edinburgh's Award programme, growing participation from zero to 145 students within three years through strategic planning, effective promotion and improvements to accessibility.
 - **Strategic Programme Management**: Took responsibility for the end-to-end planning, coordination and delivery of the programme, overseeing recruitment, participant engagement, operational logistics and successful completion of award requirements.
@@ -157,8 +157,8 @@ Through this role, I have also completed two training courses, giving me tools a
 
 | Course | Institution | Dates | Details |
 |--------|-------------|-------|---------|
-| Post Graduate Certificate of Education (PGCE) in Secondary Geography | University of Brighton | September 2015 to July 2016 | Training in contrasting secondary schools, teaching students and observing established professionals, as well as theoretical sessions on university campus.| 
-| Bachelor of Science degree in Physical Geography (2:1) | University of Brighton | September 2012 to July 2015 | Special interest and focus in GIS and spatial data analysis, climate change and environmental hazards. Personal interest in the relationship between the human and natural world, such as how impacts on community and environment and interconnected|
+| Post Graduate Certificate in Education (PGCE) in Secondary Geography | University of Brighton | September 2015 to July 2016 | Training in contrasting secondary schools, teaching students and observing established professionals, alongside theoretical sessions on university campus.| 
+| Bachelor of Science degree in Physical Geography (2:1) | University of Brighton | September 2012 to July 2015 | Special interest and focus in GIS and spatial data analysis, climate change and environmental hazards. Personal interest in the relationship between the human and natural world, particularly how impacts on communities and the environment are interconnected|
 
 ## Skills
 
@@ -167,7 +167,7 @@ Through this role, I have also completed two training courses, giving me tools a
 ### Project Management
 ### People Management
 ### Programme Development
-### AI Native User (Agents & Skills)
+### AI-Native User (Agents & Skills)
 ### Resource Design
 ### Content Development
 ### Data Analysis

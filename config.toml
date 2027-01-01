@@ -1,6 +1,6 @@
 baseURL = "https://kate.thetraceys.co.uk/"
 languageCode = "en"
-title = "Kate Tracey | Head of Geography"
+title = "Kate Tracey"
 theme = "almeida-cv"
 disableKinds = ["page", "section", "taxonomy", "term", "RSS", "sitemap"]
 

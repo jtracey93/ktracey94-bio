@@ -167,7 +167,7 @@ Through this role, I have also completed two training courses, giving me tools a
 ### Project Management
 ### People Management
 ### Programme Development
-### AI Native User (Agents, Skills, Prompt)
+### AI Native User (Agents & Skills)
 ### Resource Design
 ### Content Development
 ### Data Analysis

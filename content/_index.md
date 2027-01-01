@@ -35,7 +35,7 @@ Values-Driven Leader | Creative Resource Developer | Champion of Meaningful Chan
 
 ## Profile
 
-I am a values-driven leader with experience in people management, programme and resource development and organisational change. I bring people together to creatively and dynamically solve problems, achieving improved, measurable results. I build and lead teams with compassion, understanding different perspectives and giving people the support and confidence to do their best work. <br><br>My background is in education, where I am currently Head of Geography in a large comprehensive secondary school (approximately 1,600 students). Under my leadership, **departmental pass rates have increased from 77% in 2023 to 84.4% in 2026**. I've led curriculum development, dynamically adapted our working practices to meet emerging needs and supported colleagues' professional growth. <br><br>I’ve established and delivered projects from the ground up, including a programme which grew under my leadership **from zero to 145 participants** and continued successfully through clear succession planning. Alongside this, I am also a voluntary workplace representative for **74 colleagues**, working alongside senior leadership to improve organisational processes, employee wellbeing and workplace practices.<br><br>These achievements reflect my confidence and ability to collaborate across departments and build relationships with senior leadership and other stakeholders. I am also a confident data analyst, responsible budget holder and clear, approachable communicator.
+I am a values-driven leader with experience in people management, programme and resource development, and organisational change. I bring people together to creatively and dynamically solve problems, achieving improved, measurable results. I build and lead teams with compassion, understanding different perspectives and giving people the support and confidence to do their best work. <br><br>My background is in education, where I am currently Head of Geography in a large comprehensive secondary school (approximately 1,600 students). Under my leadership, **departmental pass rates have increased from 77% in 2023 to 84.4% in 2026**. I've led curriculum development, adapted our working practices to meet emerging needs, and supported colleagues' professional growth. <br><br>I’ve established and delivered projects from the ground up, including a programme that grew **from zero to 145 participants** under my leadership and continued successfully through clear succession planning. Alongside this, I am also a voluntary workplace representative for **74 colleagues**, working alongside senior leadership to improve organisational processes, employee wellbeing and workplace practices.<br><br>These achievements reflect my confidence and ability to collaborate across departments and build relationships with senior leadership and other stakeholders. I am also a confident data analyst, responsible budget holder and clear, approachable communicator.
 
 Throughout my career, I have been motivated by a genuine desire to help others succeed, whether that’s supporting colleagues in developing their confidence and skill set, creating engaging and accessible resources or finding efficient, purposeful ways of working. I enjoy the challenge of identifying where things could be better, developing creative and practical solutions, and bringing people together to make those changes happen. Working in a demanding environment has strengthened my ability to balance strategic and operational responsibilities, while ensuring the people affected by change are heard, supported and represented. Equally, I'm not afraid to challenge existing practices when I believe there's a better or fairer way forward, with purpose and value at the forefront of my decision-making.
 
@@ -71,7 +71,7 @@ I genuinely enjoy supporting people to grow and recognise that everyone brings d
 
 I believe effective leadership is about finding the right balance between offering support and giving people the independence to develop. I'm proud of the collaborative team we've built, where colleagues can learn from one another, take responsibility and work towards shared goals.
 
-### Curriculum Development & Innovation | lightbulb
+### Curriculum Development and Innovation | lightbulb
 
 When I became Head of Geography in 2021, I recognised an opportunity to rethink how our curriculum was structured and delivered. I wanted learning to feel more purposeful, engaging and connected to the world beyond the classroom, while ensuring students developed the knowledge and skills they needed to succeed.
 
@@ -120,36 +120,36 @@ Through this role, I have also completed two training courses, giving me tools a
 
 - **Strategic Leadership**: Independently lead the direction, development and continuous improvement of the Geography department, establishing a clear vision and translating long-term objectives into practical, achievable outcomes.
 - **People Management**: Directly managing a team of three professionals, taking responsibility for performance management, professional development, workload allocation and maintaining high standards of delivery.
-- **Development & Mentoring**: Coaching and mentoring colleagues, including early-career teachers, providing structured professional guidance, constructive feedback and opportunities to develop confidence, expertise and independence.
-- **Curriculum Design & Development**: Lead the design, implementation and evaluation of a comprehensive curriculum, ensuring learning is engaging, purposeful, accessible and connected to contemporary issues and real-world challenges.
-- **Data Analysis & Evidence-Based Strategy**: Analyse exam results, assessment outcomes and performance data to identify trends, gaps and opportunities for improvement. Developing targeted interventions and evaluating their short and long-term effectiveness.
+- **Development and Mentoring**: Coaching and mentoring colleagues, including early-career teachers, providing structured professional guidance, constructive feedback and opportunities to develop confidence, expertise and independence.
+- **Curriculum Design and Development**: Lead the design, implementation and evaluation of a comprehensive curriculum, ensuring learning is engaging, purposeful, accessible and connected to contemporary issues and real-world challenges.
+- **Data Analysis and Evidence-Based Strategy**: Analyse exam results, assessment outcomes and performance data to identify trends, gaps and opportunities for improvement. Developing targeted interventions and evaluating their short and long-term effectiveness.
 - **Quality Assurance**: Establish and maintain consistently high standards through lesson observations, assessment moderation, work scrutiny and ongoing evaluation of teaching and learning resources.
-- **Collaborative Leadership & Delegation**: Establish a shared strategic vision while empowering colleagues to take ownership of curriculum planning and delivery, maintaining oversight through clear expectations and quality assurance.
+- **Collaborative Leadership and Delegation**: Establish a shared strategic vision while empowering colleagues to take ownership of curriculum planning and delivery, maintaining oversight through clear expectations and quality assurance.
 - **Operational Management**: Oversee the day-to-day operation of the department, coordinating staffing, resources, assessment schedules and competing priorities to ensure effective and consistent delivery.
-- **Budget & Resource Management**: Manage departmental budgets, prioritise expenditure and allocate resources effectively, consistently operating within financial constraints.
-- **Professional Development & Training**: Design and deliver professional development sessions, sharing effective practice, introducing new approaches and supporting improvements in teaching, assessment and resource development.
-- **Conflict Resolution & Problem-Solving**: Manage challenging situations involving colleagues, facilitating constructive conversations, establishing clear expectations and escalating concerns appropriately.
-- **Employee Wellbeing & Support**: Foster a compassionate and supportive working environment, responding proactively to colleagues' professional and personal challenges while balancing individual needs with organisational responsibilities.
-- **Project Planning & Delivery**: Plan and coordinate educational visits, fieldwork projects and enrichment opportunities, managing logistics, budgets, external partnerships and risk assessments to ensure successful delivery.
+- **Budget and Resource Management**: Manage departmental budgets, prioritise expenditure and allocate resources effectively, consistently operating within financial constraints.
+- **Professional Development and Training**: Design and deliver professional development sessions, sharing effective practice, introducing new approaches and supporting improvements in teaching, assessment and resource development.
+- **Conflict Resolution and Problem-Solving**: Manage challenging situations involving colleagues, facilitating constructive conversations, establishing clear expectations and escalating concerns appropriately.
+- **Employee Wellbeing and Support**: Foster a compassionate and supportive working environment, responding proactively to colleagues' professional and personal challenges while balancing individual needs with organisational responsibilities.
+- **Project Planning and Delivery**: Plan and coordinate educational visits, fieldwork projects and enrichment opportunities, managing logistics, budgets, external partnerships and risk assessments to ensure successful delivery.
 
 #### Teacher of Geography | September 2016 to present
 
-- **Learning & Resource Development**: Design and create engaging, accessible and inclusive educational resources, including presentations, learning activities and assessment materials, translating complex information into clear, digestible and purposeful content.
-- **Communication & Presentation**: Communicate complex concepts clearly and confidently to audiences with varying levels of prior knowledge, adapting explanations, language and presentation techniques to maximise understanding and engagement.
-- **Inclusive Practice & Accessibility**: Adapt learning materials, teaching approaches and communication strategies to accommodate diverse learning needs, ensuring equitable access to information and removing barriers to participation.
-- **Assessment & Feedback**: Design and deliver assessments to evaluate understanding, identify areas for development and provide constructive, actionable feedback that supports continuous improvement.
-- **Relationship Building & Stakeholder Engagement**: Establish positive, professional relationships with students, parents, colleagues and external stakeholders, maintaining effective communication and navigating sensitive conversations with empathy and professionalism.
-- **Safeguarding & Professional Responsibility**: Maintain a safe, supportive and inclusive learning environment, exercising sound judgement, managing sensitive information appropriately and adhering to safeguarding, health and safety and data protection requirements.
+- **Learning and Resource Development**: Design and create engaging, accessible and inclusive educational resources, including presentations, learning activities and assessment materials, translating complex information into clear, digestible and purposeful content.
+- **Communication and Presentation**: Communicate complex concepts clearly and confidently to audiences with varying levels of prior knowledge, adapting explanations, language and presentation techniques to maximise understanding and engagement.
+- **Inclusive Practice and Accessibility**: Adapt learning materials, teaching approaches and communication strategies to accommodate diverse learning needs, ensuring equitable access to information and removing barriers to participation.
+- **Assessment and Feedback**: Design and deliver assessments to evaluate understanding, identify areas for development and provide constructive, actionable feedback that supports continuous improvement.
+- **Relationship Building and Stakeholder Engagement**: Establish positive, professional relationships with students, parents, colleagues and external stakeholders, maintaining effective communication and navigating sensitive conversations with empathy and professionalism.
+- **Safeguarding and Professional Responsibility**: Maintain a safe, supportive and inclusive learning environment, exercising sound judgement, managing sensitive information appropriately and adhering to safeguarding, health and safety and data protection requirements.
 
 #### Duke of Edinburgh’s Award Coordinator | September 2018 to April 2021
 
-- **Programme Development & Growth**: Successfully launched the Duke of Edinburgh's Award programme, growing participation from zero to 145 students within three years through strategic planning, effective promotion and improvements to accessibility.
+- **Programme Development and Growth**: Successfully launched the Duke of Edinburgh's Award programme, growing participation from zero to 145 students within three years through strategic planning, effective promotion and improvements to accessibility.
 - **Strategic Programme Management**: Took responsibility for the end-to-end planning, coordination and delivery of the programme, overseeing recruitment, participant engagement, operational logistics and successful completion of award requirements.
-- **Equality, Diversity & Inclusion**: Identified and addressed barriers to participation, introducing measures to improve financial accessibility, accommodate additional needs and simplify administrative processes, ensuring opportunities were available to a wider range of students.
-- **Stakeholder Engagement & Programme Promotion**: Developed and delivered presentations, assemblies and communications to promote participation, building positive relationships with students, families, external providers and community organisations.
-- **Volunteer Coordination & Partnership Development**: Recruited and coordinated volunteers to support programme delivery, establishing relationships with external organisations and delivering training and briefings to ensure safe, effective participation.
-- **Operational & Financial Management**: Managed programme budgets, payments, equipment and resources, coordinating expeditions, transport, accommodation and logistical arrangements while maintaining rigorous safeguarding and risk management procedures.
-- **Monitoring, Evaluation & Impact Reporting**: Monitored participant progress and completion, analysed participation among disadvantaged groups and students with additional needs, and used performance data to demonstrate programme impact to senior leadership.
+- **Equality, Diversity and Inclusion**: Identified and addressed barriers to participation, introducing measures to improve financial accessibility, accommodate additional needs and simplify administrative processes, ensuring opportunities were available to a wider range of students.
+- **Stakeholder Engagement and Programme Promotion**: Developed and delivered presentations, assemblies and communications to promote participation, building positive relationships with students, families, external providers and community organisations.
+- **Volunteer Coordination and Partnership Development**: Recruited and coordinated volunteers to support programme delivery, establishing relationships with external organisations and delivering training and briefings to ensure safe, effective participation.
+- **Operational and Financial Management**: Managed programme budgets, payments, equipment and resources, coordinating expeditions, transport, accommodation and logistical arrangements while maintaining rigorous safeguarding and risk management procedures.
+- **Monitoring, Evaluation and Impact Reporting**: Monitored participant progress and completion, analysed participation among disadvantaged groups and students with additional needs, and used performance data to demonstrate programme impact to senior leadership.
 - **Sustainable Programme Development and Succession Planning**: Established clear systems, processes and operational frameworks to support the programme's long-term sustainability, enabling a successful transition of responsibilities and continued delivery beyond my tenure.
 
 
@@ -157,21 +157,21 @@ Through this role, I have also completed two training courses, giving me tools a
 
 | Course | Institution | Dates | Details |
 |--------|-------------|-------|---------|
-| Post Graduate Certificate in Education (PGCE) in Secondary Geography | University of Brighton | September 2015 to July 2016 | Training in contrasting secondary schools, teaching students and observing established professionals, alongside theoretical sessions on university campus.| 
-| Bachelor of Science degree in Physical Geography (2:1) | University of Brighton | September 2012 to July 2015 | Special interest and focus in GIS and spatial data analysis, climate change and environmental hazards. Personal interest in the relationship between the human and natural world, particularly how impacts on communities and the environment are interconnected|
+| Postgraduate Certificate in Education (PGCE) in Secondary Geography | University of Brighton | September 2015 to July 2016 | Training in contrasting secondary schools, teaching students and observing established professionals, alongside theoretical sessions on university campus.| 
+| Bachelor of Science degree in Physical Geography (2:1) | University of Brighton | September 2012 to July 2015 | Special interest and focus in GIS and spatial data analysis, climate change and environmental hazards. Personal interest in the relationship between the human and natural world, particularly how changes to communities and the environment are interconnected.|
 
 ## Skills
 
-### Decision-making
+### Decision-Making
 ### Strategic Leadership
 ### Project Management
 ### People Management
 ### Programme Development
-### AI-Native User (Agents & Skills)
+### AI-Native User (Agents and Skills)
 ### Resource Design
 ### Content Development
 ### Data Analysis
-### Training & Mentoring
+### Training and  Mentoring
 ### Quality Assurance
 ### Stakeholder Engagement
 ### Clear Communication
@@ -196,7 +196,7 @@ Through this role, I have also completed two training courses, giving me tools a
 - Playing piano
 - Reading
 - Current Affairs and Politics
-- Formula 1 (McLaren Fan)
+- Formula 1 (McLaren fan)
 - Walks with my Golden Retriever
 
 ## References

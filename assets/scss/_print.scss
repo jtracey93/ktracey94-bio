@@ -3,41 +3,23 @@
     margin: 14mm 15mm 16mm;
     @bottom-right {
         content: counter(page) " / " counter(pages);
-        font: 9pt Arial, sans-serif;
+        font: 9pt $text-font;
         color: $color-secondary;
     }
 }
 
 @media print {
-    @include reading-layout;
     html { background: white; }
     body {
-        font: 10.5pt/1.38 Arial, sans-serif;
-        overflow-wrap: anywhere;
+        font-size: 10.5pt;
+        line-height: 1.5;
         orphans: 3;
         widows: 3;
     }
-    .site-footer, .sections, .print-cv, .avatar, .more { display: none; }
+    .site-footer, .sections, .print-cv, .more { display: none; }
     .toggle { display: block; }
     :focus { outline: none; }
     a { color: $color-primary; }
-
-    // Flow across the full page, including when the screen layout has a sidebar.
-    .content, .resume {
-        display: flex;
-        flex-direction: column;
-        position: static;
-        width: auto;
-        height: auto;
-        min-height: 0;
-        overflow: visible;
-        background: white;
-    }
-    .content__left, .cv-body, main, aside { display: contents; }
-    .content__right { color: inherit; }
-    .mobileHeader { order: -2; }
-    .content .contact { order: -1; }
-    #references { order: 1; }
 
     .mobileHeader {
         display: grid;
@@ -47,8 +29,8 @@
         color: $color-primary;
     }
     .mobileHeader__avatar { width: 21mm; height: 21mm; }
-    .mainHeading { font: bold 24pt/1.15 Georgia, serif; }
-    .subHeading { font-size: 10pt; line-height: 1.35; margin-top: 1mm; }
+    .mainHeading { font-size: 24pt; line-height: 1.15; }
+    .subHeading { font-size: 10pt; margin-top: 1mm; }
     .contact {
         grid-column: 1 / -1;
         padding-block: 3mm;
@@ -59,7 +41,7 @@
     .contact ul { gap: 1mm 5mm; }
 
     .section__title, .sideSection__title {
-        font: bold 15pt/1.2 Georgia, serif;
+        font-size: 15pt;
         color: $color-primary;
         margin: 4mm 0 2mm;
     }

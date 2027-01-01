@@ -117,39 +117,39 @@ Through this role, I have also completed two training courses, giving me tools a
 
 #### Head of Geography | April 2021 to present
 
-- Strategic Leadership: Independently lead the direction, development and continuous improvement of the Geography department, establishing a clear vision and translating long-term objectives into practical, achievable outcomes.
+- **Strategic Leadership**: Independently lead the direction, development and continuous improvement of the Geography department, establishing a clear vision and translating long-term objectives into practical, achievable outcomes.
 - People Management: Directly managing a team of three professionals, taking responsibility for performance management, professional development, workload allocation and maintaining high standards of delivery.
-- Development & Mentoring: Coaching and mentoring colleagues, including early-career teachers, providing structured professional guidance, constructive feedback and opportunities to develop confidence, expertise and independence.
+- **Development & Mentoring**: Coaching and mentoring colleagues, including early-career teachers, providing structured professional guidance, constructive feedback and opportunities to develop confidence, expertise and independence.
 - Curriculum Design & Development: Lead the design, implementation and evaluation of a comprehensive curriculum, ensuring learning is engaging, purposeful, accessible and connected to contemporary issues and real-world challenges.
-- Data Analysis & Evidence-Based Strategy: Analyse exam results, assessment outcomes and performance data to identify trends, gaps and opportunities for improvement. Developing targeted interventions and evaluating their short and long-term effectiveness.
+- **Data Analysis & Evidence-Based Strategy**: Analyse exam results, assessment outcomes and performance data to identify trends, gaps and opportunities for improvement. Developing targeted interventions and evaluating their short and long-term effectiveness.
 - Quality Assurance: Establish and maintain consistently high standards through lesson observations, assessment moderation, work scrutiny and ongoing evaluation of teaching and learning resources.
-- Collaborative Leadership & Delegation: Establish a shared strategic vision while empowering colleagues to take ownership of curriculum planning and delivery, maintaining oversight through clear expectations and quality assurance.
+- **Collaborative Leadership & Delegation**: Establish a shared strategic vision while empowering colleagues to take ownership of curriculum planning and delivery, maintaining oversight through clear expectations and quality assurance.
 - Operational Management: Oversee the day-to-day operation of the department, coordinating staffing, resources, assessment schedules and competing priorities to ensure effective and consistent delivery.
-- Budget & Resource Management: Manage departmental budgets, prioritise expenditure and allocate resources effectively, consistently operating within financial constraints.
-- Professional Development & Training: Design and deliver professional development sessions, sharing effective practice, introducing new approaches and supporting improvements in teaching, assessment and resource development.
-- Conflict Resolution & Problem-Solving: Manage challenging situations involving colleagues, facilitating constructive conversations, establishing clear expectations and escalating concerns appropriately.
-- Employee Wellbeing & Support: Foster a compassionate and supportive working environment, responding proactively to colleagues' professional and personal challenges while balancing individual needs with organisational responsibilities.
-- Project Planning & Delivery: Plan and coordinate educational visits, fieldwork projects and enrichment opportunities, managing logistics, budgets, external partnerships and risk assessments to ensure successful delivery.
+- **Budget & Resource Management**: Manage departmental budgets, prioritise expenditure and allocate resources effectively, consistently operating within financial constraints.
+- **Professional Development & Training**: Design and deliver professional development sessions, sharing effective practice, introducing new approaches and supporting improvements in teaching, assessment and resource development.
+- **Conflict Resolution & Problem-Solving**: Manage challenging situations involving colleagues, facilitating constructive conversations, establishing clear expectations and escalating concerns appropriately.
+- **Employee Wellbeing & Support**: Foster a compassionate and supportive working environment, responding proactively to colleagues' professional and personal challenges while balancing individual needs with organisational responsibilities.
+- **Project Planning & Delivery**: Plan and coordinate educational visits, fieldwork projects and enrichment opportunities, managing logistics, budgets, external partnerships and risk assessments to ensure successful delivery.
 
 #### Teacher of Geography | September 2016 to present
 
-- Learning & Resource Development: Design and create engaging, accessible and inclusive educational resources, including presentations, learning activities and assessment materials, translating complex information into clear, digestible and purposeful content.
-- Communication & Presentation: Communicate complex concepts clearly and confidently to audiences with varying levels of prior knowledge, adapting explanations, language and presentation techniques to maximise understanding and engagement.
-- Inclusive Practice & Accessibility: Adapt learning materials, teaching approaches and communication strategies to accommodate diverse learning needs, ensuring equitable access to information and removing barriers to participation.
-- Assessment & Feedback: Design and deliver assessments to evaluate understanding, identify areas for development and provide constructive, actionable feedback that supports continuous improvement.
-- Relationship Building & Stakeholder Engagement: Establish positive, professional relationships with students, parents, colleagues and external stakeholders, maintaining effective communication and navigating sensitive conversations with empathy and professionalism.
-- Safeguarding & Professional Responsibility: Maintain a safe, supportive and inclusive learning environment, exercising sound judgement, managing sensitive information appropriately and adhering to safeguarding, health and safety and data protection requirements.
+- **Learning & Resource Development**: Design and create engaging, accessible and inclusive educational resources, including presentations, learning activities and assessment materials, translating complex information into clear, digestible and purposeful content.
+- **Communication & Presentation**: Communicate complex concepts clearly and confidently to audiences with varying levels of prior knowledge, adapting explanations, language and presentation techniques to maximise understanding and engagement.
+- **Inclusive Practice & Accessibility**: Adapt learning materials, teaching approaches and communication strategies to accommodate diverse learning needs, ensuring equitable access to information and removing barriers to participation.
+- **Assessment & Feedback**: Design and deliver assessments to evaluate understanding, identify areas for development and provide constructive, actionable feedback that supports continuous improvement.
+- **Relationship Building & Stakeholder Engagement**: Establish positive, professional relationships with students, parents, colleagues and external stakeholders, maintaining effective communication and navigating sensitive conversations with empathy and professionalism.
+- **Safeguarding & Professional Responsibility**: Maintain a safe, supportive and inclusive learning environment, exercising sound judgement, managing sensitive information appropriately and adhering to safeguarding, health and safety and data protection requirements.
 
 #### Duke of Edinburgh’s Award Coordinator | September 2018- April 2021
 
-- Programme Development & Growth: Successfully launched the Duke of Edinburgh's Award programme, growing participation from zero to 145 students within three years through strategic planning, effective promotion and improvements to accessibility.
-- Strategic Programme Management: Took responsibility for the end-to-end planning, coordination and delivery of the programme, overseeing recruitment, participant engagement, operational logistics and successful completion of award requirements.
-- Equality, Diversity & Inclusion: Identified and addressed barriers to participation, introducing measures to improve financial accessibility, accommodate additional needs and simplify administrative processes, ensuring opportunities were available to a wider range of students.
-- Stakeholder Engagement & Programme Promotion: Developed and delivered presentations, assemblies and communications to promote participation, building positive relationships with students, families, external providers and community organisations.
-- Volunteer Coordination & Partnership Development: Recruited and coordinated volunteers to support programme delivery, establishing relationships with external organisations and delivering training and briefings to ensure safe, effective participation.
-- Operational & Financial Management: Managed programme budgets, payments, equipment and resources, coordinating expeditions, transport, accommodation and logistical arrangements while maintaining rigorous safeguarding and risk management procedures.
-- Monitoring, Evaluation & Impact Reporting: Monitored participant progress and completion, analysed participation among disadvantaged groups and students with additional needs, and used performance data to demonstrate programme impact to senior leadership.
-- Sustainable Programme Development and Succession Planning: Established clear systems, processes and operational frameworks to support the programme's long-term sustainability, enabling a successful transition of responsibilities and continued delivery beyond my tenure.
+- **Programme Development & Growth**: Successfully launched the Duke of Edinburgh's Award programme, growing participation from zero to 145 students within three years through strategic planning, effective promotion and improvements to accessibility.
+- **Strategic Programme Management**: Took responsibility for the end-to-end planning, coordination and delivery of the programme, overseeing recruitment, participant engagement, operational logistics and successful completion of award requirements.
+- **Equality, Diversity & Inclusion**: Identified and addressed barriers to participation, introducing measures to improve financial accessibility, accommodate additional needs and simplify administrative processes, ensuring opportunities were available to a wider range of students.
+- **Stakeholder Engagement & Programme Promotion**: Developed and delivered presentations, assemblies and communications to promote participation, building positive relationships with students, families, external providers and community organisations.
+- **Volunteer Coordination & Partnership Development**: Recruited and coordinated volunteers to support programme delivery, establishing relationships with external organisations and delivering training and briefings to ensure safe, effective participation.
+- **Operational & Financial Management**: Managed programme budgets, payments, equipment and resources, coordinating expeditions, transport, accommodation and logistical arrangements while maintaining rigorous safeguarding and risk management procedures.
+- **Monitoring, Evaluation & Impact Reporting**: Monitored participant progress and completion, analysed participation among disadvantaged groups and students with additional needs, and used performance data to demonstrate programme impact to senior leadership.
+- **Sustainable Programme Development and Succession Planning**: Established clear systems, processes and operational frameworks to support the programme's long-term sustainability, enabling a successful transition of responsibilities and continued delivery beyond my tenure.
 
 
 ## Education

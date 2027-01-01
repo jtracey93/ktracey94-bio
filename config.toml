@@ -18,7 +18,6 @@ disableKinds = ["page", "section", "taxonomy", "term", "RSS", "sitemap"]
   colorLight = "#fffdf4"
   colorDark = "#203d30"
   pages = 1
-  swapColumns = false
   footerNote = " "
   enableMetaTags = true
 

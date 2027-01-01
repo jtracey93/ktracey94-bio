@@ -1,14 +1,91 @@
+{{- /* Render the Markdown CV in a single responsive layout. */ -}}
 {{- $data := partial "cv/data.html" . -}}
 {{- .Scratch.Set "data" $data -}}
-{{- $head := partial "head.html" . -}}
-{{- $layouts := slice "original" "atlas" "notebook" "downs" -}}
-{{- range $i, $layout := $layouts -}}
-    {{- $page := partial "resume.html" (dict "head" $head "data" $data "layout" $layout "layouts" $layouts) -}}
-    {{- if $i -}}
-        {{- /* Minify first: GitHub Pages needs index.html, not index.min.html. */ -}}
-        {{- $html := resources.FromString (printf "%s.html" $layout) $page | minify -}}
-        {{- (resources.FromString (printf "%d/index.html" $i) $html.Content).Publish -}}
-    {{- else -}}
-        {{- $page -}}
-    {{- end -}}
-{{- end -}}
+{{- $main := slice "profile" "highlights" "experience" "education" -}}
+{{- $side := slice "diplomas" "skills" "languages" "interests" -}}
+<!DOCTYPE html>
+<html lang="en" class="atlas">
+    {{ partial "head.html" . }}
+<body>
+    <div class="resume" id="top">
+        <header class="mobileHeader">
+            {{ with $data.BasicInfo.Photo }}<img class="mobileHeader__avatar" src="{{ . }}" alt="" width="400" height="400">{{ end }}
+            <div class="mobileHeader__text">
+                <h1 class="mainHeading">{{ $data.BasicInfo.FirstName }} <span>{{ $data.BasicInfo.LastName }}</span></h1>
+                {{ with $data.BasicInfo.SubTitle }}<p class="subHeading">{{ . }}</p>{{ end }}
+            </div>
+            {{ partial "_contacts.html" $data }}
+            <button type="button" class="print-cv" hidden>
+                <i class="fas fa-print" aria-hidden="true"></i> Print or save CV
+            </button>
+        </header>
+        <nav class="sections" aria-label="CV sections">
+            {{ range $main | append $side | append "references" }}
+                {{ if index $data (title .) }}<a href="#{{ i18n . | anchorize }}">{{ i18n . }}</a>{{ end }}
+            {{ end }}
+        </nav>
+        <div class="cv-body">
+            <main>
+                {{ range $main }}{{ partial (printf "_%s.html" .) $data }}{{ end }}
+            </main>
+            <aside>
+                {{ range $side }}
+                    {{ if index $data (title .) }}
+                        <div id="{{ i18n . | anchorize }}">{{ partial (printf "_%s.html" .) $data }}</div>
+                    {{ end }}
+                {{ end }}
+            </aside>
+            {{ partial "_references.html" $data }}
+        </div>
+    </div>
+    <footer class="site-footer">
+        <a href="#top"><i class="fas fa-arrow-up" aria-hidden="true"></i> Back to top</a>
+        <a href="https://github.com/jtracey93/ktracey94-bio" target="_blank" rel="noopener noreferrer" title="View source on GitHub">
+            <i class="fab fa-github" aria-hidden="true"></i> Source
+        </a>
+    </footer>
+    <script>
+        const printButton = document.querySelector('.print-cv');
+        printButton.hidden = false;
+        printButton.addEventListener('click', () => window.print());
+
+        let id = 0;
+
+        function disclosure(heading, content) {
+            if (!content?.textContent.trim() || heading.querySelector('a')) return;
+            const button = document.createElement('button');
+            button.type = 'button';
+            button.className = 'toggle';
+            content.id ||= `details-${++id}`;
+            button.setAttribute('aria-controls', content.id);
+            button.append(...heading.childNodes);
+            heading.append(button);
+
+            function show(open) {
+                button.setAttribute('aria-expanded', open);
+                content.classList.toggle('collapsed', !open);
+            }
+            show(false);
+            const row = heading.closest('.highlights__item, .experience__subheader') || button;
+            row.addEventListener('click', event => {
+                if (!content.contains(event.target) && !event.target.closest('a')) {
+                    show(button.getAttribute('aria-expanded') !== 'true');
+                }
+            });
+        }
+
+        document.querySelectorAll('.highlights__title').forEach(h => disclosure(h, h.nextElementSibling));
+        document.querySelectorAll('.experience__position').forEach(h => disclosure(h, h.parentElement.nextElementSibling));
+        const intro = document.querySelector('#profile .section__content > p:first-child');
+        if (intro?.nextElementSibling) {
+            const rest = document.createElement('div');
+            while (intro.nextSibling) rest.append(intro.nextSibling);
+            const more = document.createElement('div');
+            more.className = 'more';
+            more.textContent = 'Full profile';
+            intro.after(more, rest);
+            disclosure(more, rest);
+        }
+    </script>
+</body>
+</html>

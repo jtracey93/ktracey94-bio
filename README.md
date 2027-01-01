@@ -136,7 +136,7 @@ The site uses **Font Awesome 5.15.3 Free** (loaded via CDN). Icons appear in thr
 
 | Location | Where you set it |
 |----------|------------------|
-| Contact links (right-hand sidebar) | First column of the **Contact** table |
+| Contact links (header) | First column of the **Contact** table |
 | Highlights section | After the `\|` in each Highlights heading |
 | Transcript links (optional) | First column of the **Certifications** table |
 
@@ -173,7 +173,7 @@ hugo server
 
 Open [http://localhost:1313](http://localhost:1313) to preview the site. Hugo watches for file changes and reloads the browser automatically.
 
-The original layout stays at `/`. The footer links to Atlas (`/1/`), Notebook (`/2/`) and Downs (`/3/`). Hugo builds all four layouts from `content/_index.md` using `layouts/index.html` and `layouts/partials/resume.html`. Edit the CV once, not once per layout.
+Hugo builds the CV at `/` from `content/_index.md` using `layouts/index.html`. The site serves [Lexend](https://fonts.google.com/specimen/Lexend) from `static/fonts/lexend-latin.woff2`. Keep the [copyright notice and SIL Open Font License](static/fonts/OFL.txt) with the font.
 
 ### How the content is read
 
@@ -224,4 +224,4 @@ If the build fails, nothing is deployed and the live site stays as it was. No ma
 
 Select **Print or save CV**, or press **Ctrl+P** (**Cmd+P** on macOS). Choose a printer or **Save as PDF** in the print dialog.
 
-All four layouts use `assets/scss/_print.scss`. Printing includes the full CV, even when details are closed on screen. The text flows across as many A4 pages as it needs.
+`assets/scss/_print.scss` formats the full CV for A4 pages using Lexend. Printing includes all details, even when they are closed on screen.

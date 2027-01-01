@@ -17,13 +17,20 @@ jobs:
 
       - run: hugo --minify
 
+      - name: Check the single CV layout
+        run: |
+          test -s public/index.html
+          test -s public/fonts/lexend-latin.woff2
+          test -s public/fonts/OFL.txt
+          for path in 1 2 3; do
+            test ! -e "public/$path"
+          done
+
       - name: Check the markdown parser
         run: |
           hugo --minify --contentDir tests/content --destination "$RUNNER_TEMP/parser-check"
           while IFS= read -r expected; do
-            for page in index.html 1/index.html 2/index.html 3/index.html; do
-              grep -qF -- "$expected" "$RUNNER_TEMP/parser-check/$page" || { echo "$page is missing: $expected"; exit 1; }
-            done
+            grep -qF -- "$expected" "$RUNNER_TEMP/parser-check/index.html" || { echo "index.html is missing: $expected"; exit 1; }
           done <<'EOF'
           Print or save CV
           Mary Ann <span>Smith</span>

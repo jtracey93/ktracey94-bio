@@ -118,13 +118,13 @@ Through this role, I have also completed two training courses, giving me tools a
 #### Head of Geography | April 2021 to present
 
 - **Strategic Leadership**: Independently lead the direction, development and continuous improvement of the Geography department, establishing a clear vision and translating long-term objectives into practical, achievable outcomes.
-- People Management: Directly managing a team of three professionals, taking responsibility for performance management, professional development, workload allocation and maintaining high standards of delivery.
+- **People Management**: Directly managing a team of three professionals, taking responsibility for performance management, professional development, workload allocation and maintaining high standards of delivery.
 - **Development & Mentoring**: Coaching and mentoring colleagues, including early-career teachers, providing structured professional guidance, constructive feedback and opportunities to develop confidence, expertise and independence.
-- Curriculum Design & Development: Lead the design, implementation and evaluation of a comprehensive curriculum, ensuring learning is engaging, purposeful, accessible and connected to contemporary issues and real-world challenges.
+- **Curriculum Design & Development**: Lead the design, implementation and evaluation of a comprehensive curriculum, ensuring learning is engaging, purposeful, accessible and connected to contemporary issues and real-world challenges.
 - **Data Analysis & Evidence-Based Strategy**: Analyse exam results, assessment outcomes and performance data to identify trends, gaps and opportunities for improvement. Developing targeted interventions and evaluating their short and long-term effectiveness.
-- Quality Assurance: Establish and maintain consistently high standards through lesson observations, assessment moderation, work scrutiny and ongoing evaluation of teaching and learning resources.
+- **Quality Assurance**: Establish and maintain consistently high standards through lesson observations, assessment moderation, work scrutiny and ongoing evaluation of teaching and learning resources.
 - **Collaborative Leadership & Delegation**: Establish a shared strategic vision while empowering colleagues to take ownership of curriculum planning and delivery, maintaining oversight through clear expectations and quality assurance.
-- Operational Management: Oversee the day-to-day operation of the department, coordinating staffing, resources, assessment schedules and competing priorities to ensure effective and consistent delivery.
+- **Operational Management**: Oversee the day-to-day operation of the department, coordinating staffing, resources, assessment schedules and competing priorities to ensure effective and consistent delivery.
 - **Budget & Resource Management**: Manage departmental budgets, prioritise expenditure and allocate resources effectively, consistently operating within financial constraints.
 - **Professional Development & Training**: Design and deliver professional development sessions, sharing effective practice, introducing new approaches and supporting improvements in teaching, assessment and resource development.
 - **Conflict Resolution & Problem-Solving**: Manage challenging situations involving colleagues, facilitating constructive conversations, establishing clear expectations and escalating concerns appropriately.
